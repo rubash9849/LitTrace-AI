@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LitTrace</title>
+<style>
+  :root {
+    --bg: #f7f7f5; --card: #ffffff; --text: #1d1d1b; --muted: #5f5f5a; --line: #e2e1dc;
+    --accent: #2b5fb8; --free: #1f7a46; --free-bg: #e6f4ec; --closed: #8a5a00; --closed-bg: #fbf1dd;
+    --unknown-bg: #ececea;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161615; --card: #1f1f1d; --text: #ecebe6; --muted: #a3a29b; --line: #33332f;
+      --accent: #7fa8f0; --free: #7dd3a0; --free-bg: #1d3327; --closed: #f0c16a; --closed-bg: #3a2f17;
+      --unknown-bg: #2b2b28;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 920px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { margin: 0; font-size: 26px; }
+  .tagline { color: var(--muted); margin: 4px 0 20px; }
+  form { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px;
+         display: grid; gap: 12px; grid-template-columns: repeat(4, 1fr); }
+  label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--muted); }
+  input, select, button { font: inherit; color: var(--text); background: var(--bg);
+                          border: 1px solid var(--line); border-radius: 6px; padding: 7px 9px; min-width: 0; }
+  .wide { grid-column: span 4; } .half { grid-column: span 2; }
+  .venues { display: flex; flex-wrap: wrap; gap: 6px 14px; }
+  .venues label { flex-direction: row; align-items: center; color: var(--text); font-size: 14px; }
+  .check { flex-direction: row; align-items: center; color: var(--text); }
+  button.primary { background: var(--accent); color: #fff; border: none; font-weight: 600; cursor: pointer; }
+  button.primary:disabled { opacity: .6; cursor: wait; }
+  #status { margin: 16px 2px; color: var(--muted); min-height: 1.5em; }
+  #status.error { color: #c0392b; }
+  .toolbar { display: flex; gap: 8px; justify-content: flex-end; margin-bottom: 8px; }
+  .paper { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px;
+           margin-bottom: 12px; }
+  .paper h2 { font-size: 17px; margin: 0 0 4px; }
+  .paper h2 a { color: var(--text); text-decoration: none; }
+  .paper h2 a:hover { text-decoration: underline; }
+  .meta { color: var(--muted); font-size: 14px; }
+  .meta a { color: var(--accent); }
+  .badge { display: inline-block; font-size: 12px; padding: 2px 8px; border-radius: 999px; margin-top: 6px; }
+  .badge.free { color: var(--free); background: var(--free-bg); }
+  .badge.closed { color: var(--closed); background: var(--closed-bg); }
+  .badge.unknown { color: var(--muted); background: var(--unknown-bg); }
+  .abstract { margin: 8px 0 0; }
+  .abstract.missing { color: var(--muted); font-style: italic; }
+  .abstract.clamped { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+  .actions { display: flex; gap: 8px; margin-top: 8px; flex-wrap: wrap; align-items: center; }
+  .actions button { font-size: 13px; padding: 4px 10px; cursor: pointer; }
+  .scores { color: var(--muted); font-size: 12px; margin-left: auto; font-variant-numeric: tabular-nums; }
+  pre.bib { background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 10px;
+            font-size: 12px; overflow-x: auto; white-space: pre; margin: 8px 0 0; }
+  footer { color: var(--muted); font-size: 13px; margin-top: 28px; }
+  @media (max-width: 640px) {
+    form { grid-template-columns: 1fr 1fr; }
+    .wide, .half { grid-column: span 2; }
+    .scores { margin-left: 0; width: 100%; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>LitTrace</h1>
+  <p class="tagline">Real papers from real venues. Titles, venues and years from DBLP, abstracts from OpenAlex —
+    never written by an LLM.</p>
+
+  <form id="form">
+    <label class="wide">Topic
+      <input id="topic" required minlength="2" maxlength="300"
+             placeholder="e.g. students' trust in AI-generated code">
+    </label>
+    <label class="half">Keywords (comma-separated, optional)
+      <input id="keywords" placeholder="e.g. trust, CS1, Copilot">
+    </label>
+    <label class="half">Field
+      <select id="domain"></select>
+    </label>
+    <div class="wide">
+      <div class="meta" style="margin-bottom:4px">Venues</div>
+      <div class="venues" id="venues"></div>
+    </div>
+    <label>From year <input id="yearFrom" type="number" value="2022" min="1950" max="2100"></label>
+    <label>To year <input id="yearTo" type="number" value="2026" min="1950" max="2100"></label>
+    <label>Sort
+      <select id="sort">
+        <option value="balanced">Balanced</option>
+        <option value="relevant">Most relevant</option>
+        <option value="recent">Most recent</option>
+      </select>
+    </label>
+    <label>Results <input id="maxResults" type="number" value="10" min="1" max="50"></label>
+    <label class="check half"><input id="oaOnly" type="checkbox"> Free to read only</label>
+    <div class="half" style="display:flex;justify-content:flex-end">
+      <button class="primary" id="go" type="submit">Search</button>
+    </div>
+  </form>
+
+  <div id="status" role="status" aria-live="polite"></div>
+  <div class="toolbar" id="toolbar" hidden>
+    <button id="copyAll" type="button">Copy all BibTeX</button>
+  </div>
+  <div id="results"></div>
+
+  <footer>
+    "Free to read" says where the status comes from: the OpenAlex open-access flag, or ACM's publisher policy
+    (the ACM Digital Library has been free to read since Jan 1, 2026). The first search on a new topic can take
+    up to a minute while papers are embedded; repeat searches are fast.
+  </footer>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+let registry = null;
+let lastPapers = [];
+
+// Build elements with textContent only: data from APIs is never inserted as HTML.
+function el(tag, props = {}, ...children) {
+  const node = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) {
+    if (k === "class") node.className = v;
+    else if (k === "text") node.textContent = v;
+    else node.setAttribute(k, v);
+  }
+  for (const c of children) if (c) node.append(c);
+  return node;
+}
+
+function safeLink(url, text) {
+  // only http(s) links become clickable
+  if (!url || !/^https?:\/\//i.test(url)) return document.createTextNode(text);
+  return el("a", { href: url, target: "_blank", rel: "noopener noreferrer", text });
+}
+
+function renderVenues() {
+  const domain = registry.domains.find((d) => d.key === $("domain").value);
+  const box = $("venues");
+  box.replaceChildren();
+  for (const key of domain.venues) {
+    const v = registry.venues.find((x) => x.key === key);
+    const cb = el("input", { type: "checkbox", value: v.key });
+    cb.checked = true;
+    box.append(el("label", { title: v.name }, cb, document.createTextNode(" " + v.short_name)));
+  }
+}
+
+async function loadRegistry() {
+  const r = await fetch("/venues");
+  registry = await r.json();
+  for (const d of registry.domains) $("domain").append(el("option", { value: d.key, text: d.name }));
+  $("domain").value = "cs_education";
+  renderVenues();
+}
+
+function setStatus(text, isError = false) {
+  $("status").textContent = text;
+  $("status").className = isError ? "error" : "";
+}
+
+function authorsShort(a) {
+  return a.length > 4 ? a.slice(0, 4).join(", ") + " et al." : a.join(", ");
+}
+
+function renderPaper(p) {
+  const link = p.oa_url || p.landing_url || p.dblp_url;
+  const meta = el("div", { class: "meta" },
+    document.createTextNode(`${authorsShort(p.authors)} · ${p.venue_short} ${p.year ?? ""}`));
+  if (p.doi) meta.append(document.createTextNode(" · "), safeLink(`https://doi.org/${p.doi}`, `doi:${p.doi}`));
+  meta.append(document.createTextNode(" · "), safeLink(p.dblp_url, "DBLP"));
+
+  let badge;
+  if (p.is_free_to_read === true) badge = el("span", { class: "badge free", text: `Free to read · ${p.access_source}` });
+  else if (p.is_free_to_read === false) badge = el("span", { class: "badge closed", text: `Not open access · ${p.access_source}` });
+  else badge = el("span", { class: "badge unknown", text: "Access unknown" });
+
+  const abs = el("p", { class: p.abstract ? "abstract clamped" : "abstract missing",
+                         text: p.abstract || "Abstract unavailable" });
+  const bib = el("pre", { class: "bib", text: p.bibtex || "" });
+  bib.hidden = true;
+
+  const actions = el("div", { class: "actions" });
+  if (p.abstract) {
+    const more = el("button", { type: "button", text: "Full abstract" });
+    more.onclick = () => { abs.classList.toggle("clamped");
+                           more.textContent = abs.classList.contains("clamped") ? "Full abstract" : "Less"; };
+    actions.append(more);
+  }
+  const showBib = el("button", { type: "button", text: "BibTeX" });
+  showBib.onclick = () => { bib.hidden = !bib.hidden; };
+  const copyBib = el("button", { type: "button", text: "Copy BibTeX" });
+  copyBib.onclick = async () => { await navigator.clipboard.writeText(p.bibtex || "");
+                                  copyBib.textContent = "Copied"; setTimeout(() => copyBib.textContent = "Copy BibTeX", 1200); };
+  const s = p.scores || {};
+  actions.append(showBib, copyBib,
+    el("span", { class: "scores", text: `BM25 ${s.bm25 ?? "–"} · embedding ${s.embedding ?? "–"} · fused ${s.fused ?? "–"}` }));
+
+  return el("article", { class: "paper" },
+    el("h2", {}, document.createTextNode(`${p.rank}. `), safeLink(link, p.title)),
+    meta, badge, abs, actions, bib);
+}
+
+$("domain").addEventListener("change", renderVenues);
+
+$("form").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const params = new URLSearchParams({
+    topic: $("topic").value.trim(), domain: $("domain").value,
+    year_from: $("yearFrom").value, year_to: $("yearTo").value,
+    max_results: $("maxResults").value, sort: $("sort").value,
+    open_access_only: $("oaOnly").checked,
+  });
+  for (const k of $("keywords").value.split(",").map((x) => x.trim()).filter(Boolean)) params.append("keywords", k);
+  const chosen = [...$("venues").querySelectorAll("input:checked")].map((x) => x.value);
+  if (chosen.length === 0) { setStatus("Pick at least one venue.", true); return; }
+  for (const v of chosen) params.append("venues", v);
+
+  $("go").disabled = true;
+  $("results").replaceChildren();
+  $("toolbar").hidden = true;
+  setStatus("Searching… (a new topic can take up to a minute)");
+  try {
+    const r = await fetch(`/search?${params}`);
+    const data = await r.json();
+    if (!r.ok) throw new Error(Array.isArray(data.detail) ? data.detail.join("; ") : data.detail);
+    lastPapers = data.papers;
+    const st = data.stats;
+    if (lastPapers.length === 0) {
+      setStatus("No matching papers. Try broader words, more venues or a wider year range.");
+    } else {
+      setStatus(`${lastPapers.length} papers from ${st.candidates} candidates in ${st.venues.join(", ")} · ${st.seconds}s`
+                + (st.warning ? ` · Note: ${st.warning}` : ""));
+      $("results").append(...lastPapers.map(renderPaper));
+      $("toolbar").hidden = false;
+    }
+  } catch (err) {
+    setStatus(`Search failed: ${err.message}`, true);
+  } finally {
+    $("go").disabled = false;
+  }
+});
+
+$("copyAll").onclick = async () => {
+  await navigator.clipboard.writeText(lastPapers.map((p) => p.bibtex).join("\n\n"));
+  $("copyAll").textContent = "Copied";
+  setTimeout(() => $("copyAll").textContent = "Copy all BibTeX", 1200);
+};
+
+loadRegistry().catch(() => setStatus("Could not load venues. Is the server running?", true));
+</script>
+</body>
+</html>

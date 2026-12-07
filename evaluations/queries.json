@@ -1,0 +1,23 @@
+[
+  {"id": "cse1", "domain": "cs_education", "topic": "students' trust in AI-generated code",
+   "keywords": ["trust", "generative AI", "novice programmers"], "years": [2023, 2026]},
+  {"id": "cse2", "domain": "cs_education", "topic": "LLM coding assistants in introductory programming",
+   "keywords": ["GitHub Copilot", "ChatGPT", "CS1"], "years": [2023, 2026]},
+  {"id": "cse3", "domain": "cs_education", "topic": "keystroke data in CS1",
+   "keywords": ["keystroke", "typing", "programming process"], "years": [2020, 2026]},
+  {"id": "cse4", "domain": "cs_education", "topic": "automated feedback on programming assignments",
+   "keywords": ["automated feedback", "autograder", "hints"], "years": [2020, 2026]},
+  {"id": "cse5", "domain": "cs_education", "topic": "self-regulated learning in programming",
+   "keywords": ["self-regulation", "metacognition"], "years": [2020, 2026]},
+
+  {"id": "se1", "domain": "software_engineering", "topic": "LLM-based unit test generation",
+   "keywords": ["large language models", "unit tests", "test generation"], "years": [2023, 2026]},
+  {"id": "se2", "domain": "software_engineering", "topic": "LLM-assisted code review",
+   "keywords": ["code review", "large language models"], "years": [2023, 2026]},
+  {"id": "se3", "domain": "software_engineering", "topic": "developer productivity with AI assistants",
+   "keywords": ["productivity", "Copilot", "AI pair programming"], "years": [2022, 2026]},
+  {"id": "se4", "domain": "software_engineering", "topic": "flaky tests",
+   "keywords": ["flaky", "non-deterministic tests"], "years": [2020, 2026]},
+  {"id": "se5", "domain": "software_engineering", "topic": "software supply-chain security",
+   "keywords": ["supply chain", "dependencies", "package ecosystems"], "years": [2020, 2026]}
+]

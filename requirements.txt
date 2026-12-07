@@ -1,0 +1,15 @@
+httpx==0.29.0              # HTTP client (OpenAlex)
+pydantic==2.14.4           # data models
+pydantic-settings==2.16.4  # settings from environment / .env
+python-dotenv==1.2.4       # .env support
+PyYAML==6.0.4              # venue and field configs
+rank-bm25==0.2.2           # BM25 keyword ranking
+RapidFuzz==3.14.7          # fuzzy title matching
+google-genai==3.7.0        # Gemini API (embeddings, LLM baselines)
+
+# Web page and REST API
+fastapi==0.165.1
+uvicorn==0.55.0
+
+# Tests
+pytest==9.2.0

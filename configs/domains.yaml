@@ -1,0 +1,23 @@
+# Field presets: a domain is a named list of venue keys from venues.yaml.
+# Adding a new field = add venues to venues.yaml + a domain here. No code changes.
+
+domains:
+  cs_education:
+    name: Computing education
+    venues: [icer, sigcse, iticse, ace, toce, csedu]
+
+  software_engineering:
+    name: Software engineering
+    venues: [icse, fse, ase, tosem, tse, ese]
+
+  ai_ml:
+    name: AI / machine learning
+    venues: [neurips, icml, iclr]
+
+  nlp:
+    name: Natural language processing
+    venues: [acl, emnlp, naacl]
+
+  hci:
+    name: Human-computer interaction
+    venues: [chi]

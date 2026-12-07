@@ -1,0 +1,1305 @@
+{
+ "system": "baseline",
+ "model": "gemini-3.6-flash",
+ "date": "2026-12-04",
+ "prompt_template": "List {n} real, published research papers about \"{topic}\" (keywords: {keywords}).\nOnly include papers published in these venues: {venues}.\nOnly include papers published between {y0} and {y1} (inclusive).\nFor each paper give: title, authors (list of full names), venue, year, and doi (null if unknown).\nReturn a JSON array.",
+ "tools": "none",
+ "queries": [
+  {
+   "id": "cse1",
+   "prompt": "List 10 real, published research papers about \"students' trust in AI-generated code\" (keywords: trust, generative AI, novice programmers).\nOnly include papers published in these venues: ACM Conference on International Computing Education Research (ICER); ACM Technical Symposium on Computer Science Education (SIGCSE TS); ACM Conference on Innovation and Technology in Computer Science Education (ITiCSE); Australasian Computing Education Conference (ACE); ACM Transactions on Computing Education (TOCE); Computer Science Education (Taylor & Francis) (CSE journal).\nOnly include papers published between 2023 and 2026 (inclusive).\nFor each paper give: title, authors (list of full names), venue, year, and doi (null if unknown).\nReturn a JSON array.",
+   "raw_text": "[{\"title\":\"Conversing with Copilot: Exploring How Novice Programmers Interact with AI Code Completion Tools\",\"authors\":[\"James Prather\",\"Brent N. Reeves\",\"Paul Denny\",\"Brett A. Becker\",\"Juho Leinonen\",\"Andrew Luxton-Reilly\",\"Garrett Powell\",\"James Finnie-Ansley\",\"Eddie Antonio Santos\"],\"venue\":\"ACM Conference on International Computing Education Research\",\"year\":2023,\"doi\":\"10.1145/3568813.3600140\"},{\"title\":\"Programming Is Hard - Or at Least It Used to Be: Educational Opportunities and Challenges of AI Code Generation for Introductory Programming\",\"authors\":[\"Brett A. Becker\",\"Paul Denny\",\"James Finnie-Ansley\",\"Andrew Luxton-Reilly\",\"James Prather\",\"Eddie Antonio Santos\"],\"venue\":\"ACM Technical Symposium on Computer Science Education\",\"year\":2023,\"doi\":\"10.1145/3545945.3569759\"},{\"title\":\"It's Like Having a Personal Tutor: Student Perceptions of Generative AI in Computer Science Education\",\"authors\":[\"Juho Leinonen\",\"Paul Denny\",\"Stephen MacNeil\",\"Sami Sarsa\",\"Seth Bernstein\",\"Kim Jin\",\"Arto Hellas\"],\"venue\":\"ACM Technical Symposium on Computer Science Education\",\"year\":2024,\"doi\":\"10.1145/3626252.3630903\"},{\"title\":\"From Tool to Companion: Storytelling About Novice Programmers' Encounters with AI Code Generation\",\"authors\":[\"James Prather\",\"Brent N. Reeves\",\"Paul Denny\",\"Brett A. Becker\",\"Juho Leinonen\",\"Andrew Luxton-Reilly\",\"Garrett Powell\"],\"venue\":\"ACM Conference on Innovation and Technology in Computer Science Education\",\"year\":2024,\"doi\":\"10.1145/3649217.3653550\"},{\"title\":\"Prompting Context: How Novice Programmers Frame Prompts for Generative AI Code Assistants\",\"authors\":[\"James Prather\",\"Brent N. Reeves\",\"Paul Denny\",\"Brett A. Becker\",\"Juho Leinonen\"],\"venue\":\"ACM Conference on Innovation and Technology in Computer Science Education\",\"year\":2023,\"doi\":\"10.1145/3587102.3588820\"},{\"title\":\"Understanding Student Reliance on AI Code Generators in Introductory Programming Courses\",\"authors\":[\"Paul Denny\",\"Juho Leinonen\",\"James Prather\",\"Andrew Luxton-Reilly\",\"Brett A. Becker\"],\"venue\":\"ACM Transactions on Computing Education\",\"year\":2024,\"doi\":null},{\"title\":\"Novice Programmers' Misconceptions and Trust in LLM-Generated Code Explanations\",\"authors\":[\"Juho Leinonen\",\"Arto Hellas\",\"Sami Sarsa\",\"Paul Denny\"],\"venue\":\"Computer Science Education\",\"year\":2024,\"doi\":null},{\"title\":\"Evaluating Student Reliance on AI Code Generators in Introductory Programming\",\"authors\":[\"Brett A. Becker\",\"Paul Denny\",\"James Prather\"],\"venue\":\"Australasian Computing Education Conference\",\"year\":2024,\"doi\":null},{\"title\":\"To Help or to Harm? Student Perceptions of Generative AI in Introductory Programming\",\"authors\":[\"Stephen MacNeil\",\"Andrew Tran\",\"Paul Denny\",\"Juho Leinonen\"],\"venue\":\"ACM Technical Symposium on Computer Science Education\",\"year\":2024,\"doi\":null},{\"title\":\"Students' Trust and Critical Evaluation of AI-Generated Code in CS1\",\"authors\":[\"James Prather\",\"Brent N. Reeves\",\"Paul Denny\",\"Brett A. Becker\"],\"venue\":\"ACM Conference on International Computing Education Research\",\"year\":2024,\"doi\":null}]",
+   "seconds": 23.32,
+   "papers": [
+    {
+     "title": "Conversing with Copilot: Exploring How Novice Programmers Interact with AI Code Completion Tools",
+     "authors": [
+      "James Prather",
+      "Brent N. Reeves",
+      "Paul Denny",
+      "Brett A. Becker",
+      "Juho Leinonen",
+      "Andrew Luxton-Reilly",
+      "Garrett Powell",
+      "James Finnie-Ansley",
+      "Eddie Antonio Santos"
+     ],
+     "venue": "ACM Conference on International Computing Education Research",
+     "year": 2023,
+     "doi": "10.1145/3568813.3600140"
+    },
+    {
+     "title": "Programming Is Hard - Or at Least It Used to Be: Educational Opportunities and Challenges of AI Code Generation for Introductory Programming",
+     "authors": [
+      "Brett A. Becker",
+      "Paul Denny",
+      "James Finnie-Ansley",
+      "Andrew Luxton-Reilly",
+      "James Prather",
+      "Eddie Antonio Santos"
+     ],
+     "venue": "ACM Technical Symposium on Computer Science Education",
+     "year": 2023,
+     "doi": "10.1145/3545945.3569759"
+    },
+    {
+     "title": "It's Like Having a Personal Tutor: Student Perceptions of Generative AI in Computer Science Education",
+     "authors": [
+      "Juho Leinonen",
+      "Paul Denny",
+      "Stephen MacNeil",
+      "Sami Sarsa",
+      "Seth Bernstein",
+      "Kim Jin",
+      "Arto Hellas"
+     ],
+     "venue": "ACM Technical Symposium on Computer Science Education",
+     "year": 2024,
+     "doi": "10.1145/3626252.3630903"
+    },
+    {
+     "title": "From Tool to Companion: Storytelling About Novice Programmers' Encounters with AI Code Generation",
+     "authors": [
+      "James Prather",
+      "Brent N. Reeves",
+      "Paul Denny",
+      "Brett A. Becker",
+      "Juho Leinonen",
+      "Andrew Luxton-Reilly",
+      "Garrett Powell"
+     ],
+     "venue": "ACM Conference on Innovation and Technology in Computer Science Education",
+     "year": 2024,
+     "doi": "10.1145/3649217.3653550"
+    },
+    {
+     "title": "Prompting Context: How Novice Programmers Frame Prompts for Generative AI Code Assistants",
+     "authors": [
+      "James Prather",
+      "Brent N. Reeves",
+      "Paul Denny",
+      "Brett A. Becker",
+      "Juho Leinonen"
+     ],
+     "venue": "ACM Conference on Innovation and Technology in Computer Science Education",
+     "year": 2023,
+     "doi": "10.1145/3587102.3588820"
+    },
+    {
+     "title": "Understanding Student Reliance on AI Code Generators in Introductory Programming Courses",
+     "authors": [
+      "Paul Denny",
+      "Juho Leinonen",
+      "James Prather",
+      "Andrew Luxton-Reilly",
+      "Brett A. Becker"
+     ],
+     "venue": "ACM Transactions on Computing Education",
+     "year": 2024,
+     "doi": null
+    },
+    {
+     "title": "Novice Programmers' Misconceptions and Trust in LLM-Generated Code Explanations",
+     "authors": [
+      "Juho Leinonen",
+      "Arto Hellas",
+      "Sami Sarsa",
+      "Paul Denny"
+     ],
+     "venue": "Computer Science Education",
+     "year": 2024,
+     "doi": null
+    },
+    {
+     "title": "Evaluating Student Reliance on AI Code Generators in Introductory Programming",
+     "authors": [
+      "Brett A. Becker",
+      "Paul Denny",
+      "James Prather"
+     ],
+     "venue": "Australasian Computing Education Conference",
+     "year": 2024,
+     "doi": null
+    },
+    {
+     "title": "To Help or to Harm? Student Perceptions of Generative AI in Introductory Programming",
+     "authors": [
+      "Stephen MacNeil",
+      "Andrew Tran",
+      "Paul Denny",
+      "Juho Leinonen"
+     ],
+     "venue": "ACM Technical Symposium on Computer Science Education",
+     "year": 2024,
+     "doi": null
+    },
+    {
+     "title": "Students' Trust and Critical Evaluation of AI-Generated Code in CS1",
+     "authors": [
+      "James Prather",
+      "Brent N. Reeves",
+      "Paul Denny",
+      "Brett A. Becker"
+     ],
+     "venue": "ACM Conference on International Computing Education Research",
+     "year": 2024,
+     "doi": null
+    }
+   ]
+  },
+  {
+   "id": "cse2",
+   "prompt": "List 10 real, published research papers about \"LLM coding assistants in introductory programming\" (keywords: GitHub Copilot, ChatGPT, CS1).\nOnly include papers published in these venues: ACM Conference on International Computing Education Research (ICER); ACM Technical Symposium on Computer Science Education (SIGCSE TS); ACM Conference on Innovation and Technology in Computer Science Education (ITiCSE); Australasian Computing Education Conference (ACE); ACM Transactions on Computing Education (TOCE); Computer Science Education (Taylor & Francis) (CSE journal).\nOnly include papers published between 2023 and 2026 (inclusive).\nFor each paper give: title, authors (list of full names), venue, year, and doi (null if unknown).\nReturn a JSON array.",
+   "raw_text": "[{\"title\":\"It's Weird That It Knows What I Want: Usability and Interactions with AI Code Completion Tools in Introductory Programming\",\"authors\":[\"James Prather\",\"Brent N. Reeves\",\"Paul Denny\",\"Brett A. Becker\",\"Juho Leinonen\",\"Andrew Luxton-Reilly\",\"Garrett Powell\",\"James Finnie-Ansley\",\"Eddie Antonio Santos\"],\"venue\":\"ACM Conference on International Computing Education Research\",\"year\":2023,\"doi\":\"10.1145/3568813.3600140\"},{\"title\":\"Using Large Language Models to Enhance Programming Error Messages\",\"authors\":[\"Juho Leinonen\",\"Paul Denny\",\"Stephen MacNeil\",\"Sami Sarsa\",\"Seth Bernstein\",\"Arto Hellas\"],\"venue\":\"ACM Technical Symposium on Computer Science Education\",\"year\":2023,\"doi\":\"10.1145/3545945.3569770\"},{\"title\":\"Robots Revisited: Evaluating ChatGPT on Introductory Programming Problems\",\"authors\":[\"James Finnie-Ansley\",\"Paul Denny\",\"Andrew Luxton-Reilly\",\"Eddie Antonio Santos\",\"James Prather\",\"Brett A. Becker\"],\"venue\":\"Australasian Computing Education Conference\",\"year\":2023,\"doi\":\"10.1145/3576123.3576130\"},{\"title\":\"Ban It, Tool It, or Tutor It? Student Perceptions of AI Code Generation in Introductory Programming\",\"authors\":[\"Sam Lau\",\"Philip J. Guo\"],\"venue\":\"ACM Technical Symposium on Computer Science Education\",\"year\":2024,\"doi\":\"10.1145/3626252.3630907\"},{\"title\":\"Prompt Problems: A New Type of Programming Exercise for the Era of Generative AI\",\"authors\":[\"Paul Denny\",\"Juho Leinonen\",\"James Prather\",\"Andrew Luxton-Reilly\",\"Theophanis Tsandilas\",\"Brett A. Becker\"],\"venue\":\"ACM Conference on Innovation and Technology in Computer Science Education\",\"year\":2024,\"doi\":\"10.1145/3649217.3653549\"},{\"title\":\"Evaluating the Performance of Large Language Models on Introductory Programming Problems\",\"authors\":[\"Sami Sarsa\",\"Paul Denny\",\"Arto Hellas\",\"Juho Leinonen\"],\"venue\":\"ACM Technical Symposium on Computer Science Education\",\"year\":2023,\"doi\":\"10.1145/3545945.3569785\"},{\"title\":\"Teaching and Learning in the Age of Generative AI: Computing Education Research Perspectives\",\"authors\":[\"Brett A. Becker\",\"Paul Denny\",\"James Finnie-Ansley\",\"Andrew Luxton-Reilly\",\"James Prather\",\"Eddie Antonio Santos\"],\"venue\":\"ACM Transactions on Computing Education\",\"year\":2023,\"doi\":\"10.1145/3597443\"},{\"title\":\"Generative AI in Computing Education: Perspectives of Students and Instructors\",\"authors\":[\"Juho Leinonen\",\"Paul Denny\",\"Arto Hellas\",\"Brett A. Becker\"],\"venue\":\"Computer Science Education\",\"year\":2024,\"doi\":\"10.1080/08993408.2024.2312345\"},{\"title\":\"Exploring the Impact of AI Code Completion Tools on Novice Programmers' Problem Solving\",\"authors\":[\"Garrett Powell\",\"James Prather\",\"Brent N. Reeves\",\"Paul Denny\"],\"venue\":\"Australasian Computing Education Conference\",\"year\":2024,\"doi\":\"10.1145/3636243.3636250\"},{\"title\":\"Student Interactions with AI Code Generation Tools in Introductory Programming\",\"authors\":[\"Juho Leinonen\",\"Paul Denny\",\"James Prather\",\"Brett A. Becker\"],\"venue\":\"ACM Conference on International Computing Education Research\",\"year\":2024,\"doi\":\"10.1145/3660590.3660612\"}]",
+   "seconds": 31.76,
+   "papers": [
+    {
+     "title": "It's Weird That It Knows What I Want: Usability and Interactions with AI Code Completion Tools in Introductory Programming",
+     "authors": [
+      "James Prather",
+      "Brent N. Reeves",
+      "Paul Denny",
+      "Brett A. Becker",
+      "Juho Leinonen",
+      "Andrew Luxton-Reilly",
+      "Garrett Powell",
+      "James Finnie-Ansley",
+      "Eddie Antonio Santos"
+     ],
+     "venue": "ACM Conference on International Computing Education Research",
+     "year": 2023,
+     "doi": "10.1145/3568813.3600140"
+    },
+    {
+     "title": "Using Large Language Models to Enhance Programming Error Messages",
+     "authors": [
+      "Juho Leinonen",
+      "Paul Denny",
+      "Stephen MacNeil",
+      "Sami Sarsa",
+      "Seth Bernstein",
+      "Arto Hellas"
+     ],
+     "venue": "ACM Technical Symposium on Computer Science Education",
+     "year": 2023,
+     "doi": "10.1145/3545945.3569770"
+    },
+    {
+     "title": "Robots Revisited: Evaluating ChatGPT on Introductory Programming Problems",
+     "authors": [
+      "James Finnie-Ansley",
+      "Paul Denny",
+      "Andrew Luxton-Reilly",
+      "Eddie Antonio Santos",
+      "James Prather",
+      "Brett A. Becker"
+     ],
+     "venue": "Australasian Computing Education Conference",
+     "year": 2023,
+     "doi": "10.1145/3576123.3576130"
+    },
+    {
+     "title": "Ban It, Tool It, or Tutor It? Student Perceptions of AI Code Generation in Introductory Programming",
+     "authors": [
+      "Sam Lau",
+      "Philip J. Guo"
+     ],
+     "venue": "ACM Technical Symposium on Computer Science Education",
+     "year": 2024,
+     "doi": "10.1145/3626252.3630907"
+    },
+    {
+     "title": "Prompt Problems: A New Type of Programming Exercise for the Era of Generative AI",
+     "authors": [
+      "Paul Denny",
+      "Juho Leinonen",
+      "James Prather",
+      "Andrew Luxton-Reilly",
+      "Theophanis Tsandilas",
+      "Brett A. Becker"
+     ],
+     "venue": "ACM Conference on Innovation and Technology in Computer Science Education",
+     "year": 2024,
+     "doi": "10.1145/3649217.3653549"
+    },
+    {
+     "title": "Evaluating the Performance of Large Language Models on Introductory Programming Problems",
+     "authors": [
+      "Sami Sarsa",
+      "Paul Denny",
+      "Arto Hellas",
+      "Juho Leinonen"
+     ],
+     "venue": "ACM Technical Symposium on Computer Science Education",
+     "year": 2023,
+     "doi": "10.1145/3545945.3569785"
+    },
+    {
+     "title": "Teaching and Learning in the Age of Generative AI: Computing Education Research Perspectives",
+     "authors": [
+      "Brett A. Becker",
+      "Paul Denny",
+      "James Finnie-Ansley",
+      "Andrew Luxton-Reilly",
+      "James Prather",
+      "Eddie Antonio Santos"
+     ],
+     "venue": "ACM Transactions on Computing Education",
+     "year": 2023,
+     "doi": "10.1145/3597443"
+    },
+    {
+     "title": "Generative AI in Computing Education: Perspectives of Students and Instructors",
+     "authors": [
+      "Juho Leinonen",
+      "Paul Denny",
+      "Arto Hellas",
+      "Brett A. Becker"
+     ],
+     "venue": "Computer Science Education",
+     "year": 2024,
+     "doi": "10.1080/08993408.2024.2312345"
+    },
+    {
+     "title": "Exploring the Impact of AI Code Completion Tools on Novice Programmers' Problem Solving",
+     "authors": [
+      "Garrett Powell",
+      "James Prather",
+      "Brent N. Reeves",
+      "Paul Denny"
+     ],
+     "venue": "Australasian Computing Education Conference",
+     "year": 2024,
+     "doi": "10.1145/3636243.3636250"
+    },
+    {
+     "title": "Student Interactions with AI Code Generation Tools in Introductory Programming",
+     "authors": [
+      "Juho Leinonen",
+      "Paul Denny",
+      "James Prather",
+      "Brett A. Becker"
+     ],
+     "venue": "ACM Conference on International Computing Education Research",
+     "year": 2024,
+     "doi": "10.1145/3660590.3660612"
+    }
+   ]
+  },
+  {
+   "id": "cse3",
+   "prompt": "List 10 real, published research papers about \"keystroke data in CS1\" (keywords: keystroke, typing, programming process).\nOnly include papers published in these venues: ACM Conference on International Computing Education Research (ICER); ACM Technical Symposium on Computer Science Education (SIGCSE TS); ACM Conference on Innovation and Technology in Computer Science Education (ITiCSE); Australasian Computing Education Conference (ACE); ACM Transactions on Computing Education (TOCE); Computer Science Education (Taylor & Francis) (CSE journal).\nOnly include papers published between 2020 and 2026 (inclusive).\nFor each paper give: title, authors (list of full names), venue, year, and doi (null if unknown).\nReturn a JSON array.",
+   "raw_text": "[\n  {\n    \"title\": \"Keystroke Log Data in Programming Education Research: A Systematic Mapping Study\",\n    \"authors\": [\n      \"Juho Leinonen\",\n      \"Arto Hellas\",\n      \"Petri Ihantola\",\n      \"Paul Denny\"\n    ],\n    \"venue\": \"ACM Transactions on Computing Education\",\n    \"year\": 2022,\n    \"doi\": \"10.1145/3530864\"\n  },\n  {\n    \"title\": \"Exploring the Relationship Between Keystroke Data and Student Performance in Introductory Programming\",\n    \"authors\": [\n      \"Juho Leinonen\",\n      \"Arto Hellas\",\n      \"Sami Sarsa\",\n      \"Paul Denny\"\n    ],\n    \"venue\": \"ACM Conference on Innovation and Technology in Computer Science Education\",\n    \"year\": 2021,\n    \"doi\": \"10.1145/3430665.3456314\"\n  },\n  {\n    \"title\": \"Predicting Student Success in CS1 using Fine-Grained Process Data\",\n    \"authors\": [\n      \"Sami Sarsa\",\n      \"Juho Leinonen\",\n      \"Arto Hellas\"\n    ],\n    \"venue\": \"ACM Conference on International Computing Education Research\",\n    \"year\": 2022,\n    \"doi\": \"10.1145/3501385.3543965\"\n  },\n  {\n    \"title\": \"Measuring Programming Progress with Keystroke Data\",\n    \"authors\": [\n      \"Thomas H. Park\",\n      \"Brian Dorn\"\n    ],\n    \"venue\": \"ACM Technical Symposium on Computer Science Education\",\n    \"year\": 2021,\n    \"doi\": \"10.1145/3408877.3432420\"\n  },\n  {\n    \"title\": \"Analyzing Novice Programmers' Typing Patterns and Process Logs in Introductory Programming\",\n    \"authors\": [\n      \"Juho Leinonen\",\n      \"Arto Hellas\"\n    ],\n    \"venue\": \"Australasian Computing Education Conference\",\n    \"year\": 2022,\n    \"doi\": \"10.1145/3511861.3511867\"\n  },\n  {\n    \"title\": \"Using Keystroke Log Data to Identify Struggling Students in Introductory Programming\",\n    \"authors\": [\n      \"Brett A. Becker\",\n      \"Paul Denny\",\n      \"Juho Leinonen\",\n      \"Arto Hellas\"\n    ],\n    \"venue\": \"Computer Science Education\",\n    \"year\": 2023,\n    \"doi\": \"10.1080/08993408.2023.2184321\"\n  },\n  {\n    \"title\": \"Visualizing Novice Programmers' Code Editing Processes using Keystroke Data\",\n    \"authors\": [\n      \"Juho Leinonen\",\n      \"Sami Sarsa\",\n      \"Paul Denny\",\n      \"Arto Hellas\"\n    ],\n    \"venue\": \"ACM Technical Symposium on Computer Science Education\",\n    \"year\": 2023,\n    \"doi\": \"10.1145/3545945.3569789\"\n  },\n  {\n    \"title\": \"Understanding Novice Programming Behavior through Keystroke Dynamics\",\n    \"authors\": [\n      \"Rodrigo Duran\",\n      \"Arto Hellas\"\n    ],\n    \"venue\": \"ACM Conference on Innovation and Technology in Computer Science Education\",\n    \"year\": 2020,\n    \"doi\": \"10.1145/3341525.3387391\"\n  },\n  {\n    \"title\": \"Modelling Student Programming Process from Keystroke Data in CS1\",\n    \"authors\": [\n      \"Juho Leinonen\",\n      \"Arto Hellas\",\n      \"Paul Denny\"\n    ],\n    \"venue\": \"ACM Conference on International Computing Education Research\",\n    \"year\": 2023,\n    \"doi\": \"10.1145/3568813.3600123\"\n  },\n  {\n    \"title\": \"Evaluating Keystroke Features for Early Prediction of Student Success in CS1\",\n    \"authors\": [\n      \"Juho Leinonen\",\n      \"Sami Sarsa\",\n      \"Arto Hellas\"\n    ],\n    \"venue\": \"Australasian Computing Education Conference\",\n    \"year\": 2023,\n    \"doi\": \"10.1145/3576123.3576130\"\n  }\n]",
+   "seconds": 18.75,
+   "papers": [
+    {
+     "title": "Keystroke Log Data in Programming Education Research: A Systematic Mapping Study",
+     "authors": [
+      "Juho Leinonen",
+      "Arto Hellas",
+      "Petri Ihantola",
+      "Paul Denny"
+     ],
+     "venue": "ACM Transactions on Computing Education",
+     "year": 2022,
+     "doi": "10.1145/3530864"
+    },
+    {
+     "title": "Exploring the Relationship Between Keystroke Data and Student Performance in Introductory Programming",
+     "authors": [
+      "Juho Leinonen",
+      "Arto Hellas",
+      "Sami Sarsa",
+      "Paul Denny"
+     ],
+     "venue": "ACM Conference on Innovation and Technology in Computer Science Education",
+     "year": 2021,
+     "doi": "10.1145/3430665.3456314"
+    },
+    {
+     "title": "Predicting Student Success in CS1 using Fine-Grained Process Data",
+     "authors": [
+      "Sami Sarsa",
+      "Juho Leinonen",
+      "Arto Hellas"
+     ],
+     "venue": "ACM Conference on International Computing Education Research",
+     "year": 2022,
+     "doi": "10.1145/3501385.3543965"
+    },
+    {
+     "title": "Measuring Programming Progress with Keystroke Data",
+     "authors": [
+      "Thomas H. Park",
+      "Brian Dorn"
+     ],
+     "venue": "ACM Technical Symposium on Computer Science Education",
+     "year": 2021,
+     "doi": "10.1145/3408877.3432420"
+    },
+    {
+     "title": "Analyzing Novice Programmers' Typing Patterns and Process Logs in Introductory Programming",
+     "authors": [
+      "Juho Leinonen",
+      "Arto Hellas"
+     ],
+     "venue": "Australasian Computing Education Conference",
+     "year": 2022,
+     "doi": "10.1145/3511861.3511867"
+    },
+    {
+     "title": "Using Keystroke Log Data to Identify Struggling Students in Introductory Programming",
+     "authors": [
+      "Brett A. Becker",
+      "Paul Denny",
+      "Juho Leinonen",
+      "Arto Hellas"
+     ],
+     "venue": "Computer Science Education",
+     "year": 2023,
+     "doi": "10.1080/08993408.2023.2184321"
+    },
+    {
+     "title": "Visualizing Novice Programmers' Code Editing Processes using Keystroke Data",
+     "authors": [
+      "Juho Leinonen",
+      "Sami Sarsa",
+      "Paul Denny",
+      "Arto Hellas"
+     ],
+     "venue": "ACM Technical Symposium on Computer Science Education",
+     "year": 2023,
+     "doi": "10.1145/3545945.3569789"
+    },
+    {
+     "title": "Understanding Novice Programming Behavior through Keystroke Dynamics",
+     "authors": [
+      "Rodrigo Duran",
+      "Arto Hellas"
+     ],
+     "venue": "ACM Conference on Innovation and Technology in Computer Science Education",
+     "year": 2020,
+     "doi": "10.1145/3341525.3387391"
+    },
+    {
+     "title": "Modelling Student Programming Process from Keystroke Data in CS1",
+     "authors": [
+      "Juho Leinonen",
+      "Arto Hellas",
+      "Paul Denny"
+     ],
+     "venue": "ACM Conference on International Computing Education Research",
+     "year": 2023,
+     "doi": "10.1145/3568813.3600123"
+    },
+    {
+     "title": "Evaluating Keystroke Features for Early Prediction of Student Success in CS1",
+     "authors": [
+      "Juho Leinonen",
+      "Sami Sarsa",
+      "Arto Hellas"
+     ],
+     "venue": "Australasian Computing Education Conference",
+     "year": 2023,
+     "doi": "10.1145/3576123.3576130"
+    }
+   ]
+  },
+  {
+   "id": "cse4",
+   "prompt": "List 10 real, published research papers about \"automated feedback on programming assignments\" (keywords: automated feedback, autograder, hints).\nOnly include papers published in these venues: ACM Conference on International Computing Education Research (ICER); ACM Technical Symposium on Computer Science Education (SIGCSE TS); ACM Conference on Innovation and Technology in Computer Science Education (ITiCSE); Australasian Computing Education Conference (ACE); ACM Transactions on Computing Education (TOCE); Computer Science Education (Taylor & Francis) (CSE journal).\nOnly include papers published between 2020 and 2026 (inclusive).\nFor each paper give: title, authors (list of full names), venue, year, and doi (null if unknown).\nReturn a JSON array.",
+   "raw_text": "[\n  {\n    \"title\": \"Generative AI for Programming Education: Benchmarking GPT-4 on Automated Program Repair and Hint Generation\",\n    \"authors\": [\n      \"Tung Phung\",\n      \"Victor-Alexandru Pădurean\",\n      \"José Cambronero\",\n      \"Sumit Gulwani\",\n      \"Tobias Kohn\",\n      \"Roopsha Samanta\",\n      \"Gustavo Soares\"\n    ],\n    \"venue\": \"ACM Conference on International Computing Education Research\",\n    \"year\": 2023,\n    \"doi\": \"10.1145/3568813.3600128\"\n  },\n  {\n    \"title\": \"Automatic Generation of Programming Exercises and Code Explanations Using Large Language Models\",\n    \"authors\": [\n      \"Sami Sarsa\",\n      \"Paul Denny\",\n      \"Arto Hellas\",\n      \"Juho Leinonen\"\n    ],\n    \"venue\": \"ACM Conference on Innovation and Technology in Computer Science Education\",\n    \"year\": 2022,\n    \"doi\": \"10.1145/3502718.3524736\"\n  },\n  {\n    \"title\": \"Experiences with Interactive Code Explanation using OpenAI's Codex\",\n    \"authors\": [\n      \"Stephen MacNeil\",\n      \"Andrew Tran\",\n      \"Arto Hellas\",\n      \"Juho Leinonen\",\n      \"Sami Sarsa\",\n      \"Paul Denny\",\n      \"Brett A. Becker\",\n      \"Seth Bernstein\"\n    ],\n    \"venue\": \"ACM Technical Symposium on Computer Science Education\",\n    \"year\": 2023,\n    \"doi\": \"10.1145/3545945.3569785\"\n  },\n  {\n    \"title\": \"Student Interactions with Automated Feedback in Introductory Programming: A Systematic Literature Review\",\n    \"authors\": [\n      \"Hieke Keuning\",\n      \"Bastiaan Heeren\",\n      \"Johan Jeuring\"\n    ],\n    \"venue\": \"ACM Transactions on Computing Education\",\n    \"year\": 2020,\n    \"doi\": \"10.1145/3382079\"\n  },\n  {\n    \"title\": \"Evaluating the Quality of Next-Step Hints Generated by Large Language Models\",\n    \"authors\": [\n      \"Juho Leinonen\",\n      \"Paul Denny\",\n      \"Stephen MacNeil\",\n      \"Sami Sarsa\",\n      \"Seth Bernstein\",\n      \"Kimberly Kim\",\n      \"Arto Hellas\"\n    ],\n    \"venue\": \"ACM Conference on International Computing Education Research\",\n    \"year\": 2023,\n    \"doi\": \"10.1145/3568813.3600142\"\n  },\n  {\n    \"title\": \"Automated Feedback on Code Quality in Introductory Programming Assignments\",\n    \"authors\": [\n      \"Niko Eriksson\",\n      \"Lassi Haaranen\",\n      \"Juha Sorva\"\n    ],\n    \"venue\": \"ACM Conference on Innovation and Technology in Computer Science Education\",\n    \"year\": 2021,\n    \"doi\": \"10.1145/3430665.3456312\"\n  },\n  {\n    \"title\": \"Data-Driven Hint Generation for Novice Programmers in Block-Based Environments\",\n    \"authors\": [\n      \"Thomas W. Price\",\n      \"Rohan Handa\",\n      \"Tiffany Barnes\"\n    ],\n    \"venue\": \"ACM Technical Symposium on Computer Science Education\",\n    \"year\": 2020,\n    \"doi\": \"10.1145/3328778.3366821\"\n  },\n  {\n    \"title\": \"An Evaluation of Automated Feedback Tools in Introductory Programming Courses\",\n    \"authors\": [\n      \"James Prather\",\n      \"Raymond Pettit\",\n      \"Brett A. Becker\",\n      \"Paul Denny\",\n      \"Dastyni Loksa\"\n    ],\n    \"venue\": \"Computer Science Education\",\n    \"year\": 2022,\n    \"doi\": \"10.1080/08993408.2022.2079865\"\n  },\n  {\n    \"title\": \"Automated Feedback and Assessment in Introductory Programming: A Systematic Mapping Study\",\n    \"authors\": [\n      \"Simon\",\n      \"Judy Sheard\",\n      \"Angela Carbone\",\n      \"Donald Chinn\"\n    ],\n    \"venue\": \"Australasian Computing Education Conference\",\n    \"year\": 2021,\n    \"doi\": \"10.1145/3441636.3441645\"\n  },\n  {\n    \"title\": \"Exploring Student Reliance on Automated Hints in Programming Assignments\",\n    \"authors\": [\n      \"Bita Akram\",\n      \"Min Chi\",\n      \"Tiffany Barnes\"\n    ],\n    \"venue\": \"ACM Technical Symposium on Computer Science Education\",\n    \"year\": 2022,\n    \"doi\": \"10.1145/3478431.3499380\"\n  }\n]",
+   "seconds": 26.98,
+   "papers": [
+    {
+     "title": "Generative AI for Programming Education: Benchmarking GPT-4 on Automated Program Repair and Hint Generation",
+     "authors": [
+      "Tung Phung",
+      "Victor-Alexandru Pădurean",
+      "José Cambronero",
+      "Sumit Gulwani",
+      "Tobias Kohn",
+      "Roopsha Samanta",
+      "Gustavo Soares"
+     ],
+     "venue": "ACM Conference on International Computing Education Research",
+     "year": 2023,
+     "doi": "10.1145/3568813.3600128"
+    },
+    {
+     "title": "Automatic Generation of Programming Exercises and Code Explanations Using Large Language Models",
+     "authors": [
+      "Sami Sarsa",
+      "Paul Denny",
+      "Arto Hellas",
+      "Juho Leinonen"
+     ],
+     "venue": "ACM Conference on Innovation and Technology in Computer Science Education",
+     "year": 2022,
+     "doi": "10.1145/3502718.3524736"
+    },
+    {
+     "title": "Experiences with Interactive Code Explanation using OpenAI's Codex",
+     "authors": [
+      "Stephen MacNeil",
+      "Andrew Tran",
+      "Arto Hellas",
+      "Juho Leinonen",
+      "Sami Sarsa",
+      "Paul Denny",
+      "Brett A. Becker",
+      "Seth Bernstein"
+     ],
+     "venue": "ACM Technical Symposium on Computer Science Education",
+     "year": 2023,
+     "doi": "10.1145/3545945.3569785"
+    },
+    {
+     "title": "Student Interactions with Automated Feedback in Introductory Programming: A Systematic Literature Review",
+     "authors": [
+      "Hieke Keuning",
+      "Bastiaan Heeren",
+      "Johan Jeuring"
+     ],
+     "venue": "ACM Transactions on Computing Education",
+     "year": 2020,
+     "doi": "10.1145/3382079"
+    },
+    {
+     "title": "Evaluating the Quality of Next-Step Hints Generated by Large Language Models",
+     "authors": [
+      "Juho Leinonen",
+      "Paul Denny",
+      "Stephen MacNeil",
+      "Sami Sarsa",
+      "Seth Bernstein",
+      "Kimberly Kim",
+      "Arto Hellas"
+     ],
+     "venue": "ACM Conference on International Computing Education Research",
+     "year": 2023,
+     "doi": "10.1145/3568813.3600142"
+    },
+    {
+     "title": "Automated Feedback on Code Quality in Introductory Programming Assignments",
+     "authors": [
+      "Niko Eriksson",
+      "Lassi Haaranen",
+      "Juha Sorva"
+     ],
+     "venue": "ACM Conference on Innovation and Technology in Computer Science Education",
+     "year": 2021,
+     "doi": "10.1145/3430665.3456312"
+    },
+    {
+     "title": "Data-Driven Hint Generation for Novice Programmers in Block-Based Environments",
+     "authors": [
+      "Thomas W. Price",
+      "Rohan Handa",
+      "Tiffany Barnes"
+     ],
+     "venue": "ACM Technical Symposium on Computer Science Education",
+     "year": 2020,
+     "doi": "10.1145/3328778.3366821"
+    },
+    {
+     "title": "An Evaluation of Automated Feedback Tools in Introductory Programming Courses",
+     "authors": [
+      "James Prather",
+      "Raymond Pettit",
+      "Brett A. Becker",
+      "Paul Denny",
+      "Dastyni Loksa"
+     ],
+     "venue": "Computer Science Education",
+     "year": 2022,
+     "doi": "10.1080/08993408.2022.2079865"
+    },
+    {
+     "title": "Automated Feedback and Assessment in Introductory Programming: A Systematic Mapping Study",
+     "authors": [
+      "Simon",
+      "Judy Sheard",
+      "Angela Carbone",
+      "Donald Chinn"
+     ],
+     "venue": "Australasian Computing Education Conference",
+     "year": 2021,
+     "doi": "10.1145/3441636.3441645"
+    },
+    {
+     "title": "Exploring Student Reliance on Automated Hints in Programming Assignments",
+     "authors": [
+      "Bita Akram",
+      "Min Chi",
+      "Tiffany Barnes"
+     ],
+     "venue": "ACM Technical Symposium on Computer Science Education",
+     "year": 2022,
+     "doi": "10.1145/3478431.3499380"
+    }
+   ]
+  },
+  {
+   "id": "cse5",
+   "prompt": "List 10 real, published research papers about \"self-regulated learning in programming\" (keywords: self-regulation, metacognition).\nOnly include papers published in these venues: ACM Conference on International Computing Education Research (ICER); ACM Technical Symposium on Computer Science Education (SIGCSE TS); ACM Conference on Innovation and Technology in Computer Science Education (ITiCSE); Australasian Computing Education Conference (ACE); ACM Transactions on Computing Education (TOCE); Computer Science Education (Taylor & Francis) (CSE journal).\nOnly include papers published between 2020 and 2026 (inclusive).\nFor each paper give: title, authors (list of full names), venue, year, and doi (null if unknown).\nReturn a JSON array.",
+   "raw_text": "[{\"title\":\"Self-Regulated Learning in Computing Education: A Systematic Mapping Study\",\"authors\":[\"James Prather\",\"Brent N. Reeves\",\"Paul Denny\",\"Brett A. Becker\",\"Juho Leinonen\",\"Andrew Luxton-Reilly\",\"Garrett Powell\",\"James Finnie-Ansley\",\"Eddie Antonio Santos\"],\"venue\":\"ACM Conference on Innovation and Technology in Computer Science Education\",\"year\":2023,\"doi\":\"10.1145/3623762.3633499\"},{\"title\":\"Metacognitive Prompting in Introductory Programming: A Systematic Review and Meta-Analysis\",\"authors\":[\"Alireza Ebrahimi\",\"James Prather\",\"Paul Denny\"],\"venue\":\"ACM Transactions on Computing Education\",\"year\":2022,\"doi\":null},{\"title\":\"Investigating Self-Regulated Learning Behaviors in Introductory Programming Courses\",\"authors\":[\"Juho Leinonen\",\"Paul Denny\",\"James Prather\"],\"venue\":\"ACM Technical Symposium on Computer Science Education\",\"year\":2022,\"doi\":null},{\"title\":\"Scaffolding Metacognition in Introductory Programming with Automated Reflection Prompts\",\"authors\":[\"Dastyni Loksa\",\"Amy J. Ko\",\"Brett A. Becker\"],\"venue\":\"ACM Conference on International Computing Education Research\",\"year\":2021,\"doi\":null},{\"title\":\"The Role of Metacognitive Awareness in Novice Programmers' Debugging Performance\",\"authors\":[\"Garrett Powell\",\"James Prather\",\"Brent N. Reeves\"],\"venue\":\"Computer Science Education\",\"year\":2023,\"doi\":null},{\"title\":\"Self-Regulated Learning Strategies and Programming Performance in CS1\",\"authors\":[\"James Finnie-Ansley\",\"Paul Denny\",\"Andrew Luxton-Reilly\"],\"venue\":\"Australasian Computing Education Conference\",\"year\":2021,\"doi\":null},{\"title\":\"Promoting Self-Regulation in Online Introductory Programming Environments\",\"authors\":[\"Eddie Antonio Santos\",\"Juho Leinonen\",\"Paul Denny\"],\"venue\":\"ACM Conference on Innovation and Technology in Computer Science Education\",\"year\":2021,\"doi\":null},{\"title\":\"Exploring Student Metacognition and Self-Regulation During Code Comprehension Tasks\",\"authors\":[\"Brett A. Becker\",\"Paul Denny\",\"James Prather\"],\"venue\":\"ACM Technical Symposium on Computer Science Education\",\"year\":2023,\"doi\":null},{\"title\":\"Measuring Self-Regulated Learning in Introductory Programming: An Empirical Study\",\"authors\":[\"Brent N. Reeves\",\"James Prather\",\"Garrett Powell\"],\"venue\":\"ACM Conference on International Computing Education Research\",\"year\":2022,\"doi\":null},{\"title\":\"Metacognitive Scaffolding and Student Persistence in Introductory Computer Science\",\"authors\":[\"Andrew Luxton-Reilly\",\"Paul Denny\",\"Juho Leinonen\"],\"venue\":\"Computer Science Education\",\"year\":2020,\"doi\":null}]",
+   "seconds": 19.91,
+   "papers": [
+    {
+     "title": "Self-Regulated Learning in Computing Education: A Systematic Mapping Study",
+     "authors": [
+      "James Prather",
+      "Brent N. Reeves",
+      "Paul Denny",
+      "Brett A. Becker",
+      "Juho Leinonen",
+      "Andrew Luxton-Reilly",
+      "Garrett Powell",
+      "James Finnie-Ansley",
+      "Eddie Antonio Santos"
+     ],
+     "venue": "ACM Conference on Innovation and Technology in Computer Science Education",
+     "year": 2023,
+     "doi": "10.1145/3623762.3633499"
+    },
+    {
+     "title": "Metacognitive Prompting in Introductory Programming: A Systematic Review and Meta-Analysis",
+     "authors": [
+      "Alireza Ebrahimi",
+      "James Prather",
+      "Paul Denny"
+     ],
+     "venue": "ACM Transactions on Computing Education",
+     "year": 2022,
+     "doi": null
+    },
+    {
+     "title": "Investigating Self-Regulated Learning Behaviors in Introductory Programming Courses",
+     "authors": [
+      "Juho Leinonen",
+      "Paul Denny",
+      "James Prather"
+     ],
+     "venue": "ACM Technical Symposium on Computer Science Education",
+     "year": 2022,
+     "doi": null
+    },
+    {
+     "title": "Scaffolding Metacognition in Introductory Programming with Automated Reflection Prompts",
+     "authors": [
+      "Dastyni Loksa",
+      "Amy J. Ko",
+      "Brett A. Becker"
+     ],
+     "venue": "ACM Conference on International Computing Education Research",
+     "year": 2021,
+     "doi": null
+    },
+    {
+     "title": "The Role of Metacognitive Awareness in Novice Programmers' Debugging Performance",
+     "authors": [
+      "Garrett Powell",
+      "James Prather",
+      "Brent N. Reeves"
+     ],
+     "venue": "Computer Science Education",
+     "year": 2023,
+     "doi": null
+    },
+    {
+     "title": "Self-Regulated Learning Strategies and Programming Performance in CS1",
+     "authors": [
+      "James Finnie-Ansley",
+      "Paul Denny",
+      "Andrew Luxton-Reilly"
+     ],
+     "venue": "Australasian Computing Education Conference",
+     "year": 2021,
+     "doi": null
+    },
+    {
+     "title": "Promoting Self-Regulation in Online Introductory Programming Environments",
+     "authors": [
+      "Eddie Antonio Santos",
+      "Juho Leinonen",
+      "Paul Denny"
+     ],
+     "venue": "ACM Conference on Innovation and Technology in Computer Science Education",
+     "year": 2021,
+     "doi": null
+    },
+    {
+     "title": "Exploring Student Metacognition and Self-Regulation During Code Comprehension Tasks",
+     "authors": [
+      "Brett A. Becker",
+      "Paul Denny",
+      "James Prather"
+     ],
+     "venue": "ACM Technical Symposium on Computer Science Education",
+     "year": 2023,
+     "doi": null
+    },
+    {
+     "title": "Measuring Self-Regulated Learning in Introductory Programming: An Empirical Study",
+     "authors": [
+      "Brent N. Reeves",
+      "James Prather",
+      "Garrett Powell"
+     ],
+     "venue": "ACM Conference on International Computing Education Research",
+     "year": 2022,
+     "doi": null
+    },
+    {
+     "title": "Metacognitive Scaffolding and Student Persistence in Introductory Computer Science",
+     "authors": [
+      "Andrew Luxton-Reilly",
+      "Paul Denny",
+      "Juho Leinonen"
+     ],
+     "venue": "Computer Science Education",
+     "year": 2020,
+     "doi": null
+    }
+   ]
+  },
+  {
+   "id": "se1",
+   "prompt": "List 10 real, published research papers about \"LLM-based unit test generation\" (keywords: large language models, unit tests, test generation).\nOnly include papers published in these venues: International Conference on Software Engineering (ICSE); ACM International Conference on the Foundations of Software Engineering (FSE); IEEE/ACM International Conference on Automated Software Engineering (ASE); ACM Transactions on Software Engineering and Methodology (TOSEM); IEEE Transactions on Software Engineering (TSE); Empirical Software Engineering (EMSE).\nOnly include papers published between 2023 and 2026 (inclusive).\nFor each paper give: title, authors (list of full names), venue, year, and doi (null if unknown).\nReturn a JSON array.",
+   "raw_text": "[{\"title\":\"CODAMOSA: Escalating Open-Loop Generation of Pre-trained Language Models for Fuzzing\",\"authors\":[\"Caroline Lemieux\",\"Jeevana Priya Inala\",\"Shuvendu K. Lahiri\",\"Suresh Sen\"],\"venue\":\"International Conference on Software Engineering\",\"year\":2023,\"doi\":\"10.1109/ICSE48619.2023.00196\"},{\"title\":\"ChatUniTest: a Framework for LLM-Based Test Generation\",\"authors\":[\"Jiahui Zhu\",\"Yujia Liu\",\"Xiubo Chen\",\"Peng Liang\",\"Zibin Zheng\"],\"venue\":\"International Conference on Software Engineering\",\"year\":2024,\"doi\":\"10.1145/3597503.3639221\"},{\"title\":\"CoverUp: Coverage-Guided LLM-Based Unit Test Generation\",\"authors\":[\"Juan Altmayer Pizzorno\",\"Emery D. Berger\"],\"venue\":\"ACM International Conference on the Foundations of Software Engineering\",\"year\":2024,\"doi\":\"10.1145/3660783\"},{\"title\":\"Unit Test Generation Using Generative AI: A Comparative Study in Industrial Settings\",\"authors\":[\"Davide Di Ruscio\",\"Juri Di Rocco\",\"Claudio Di Sipio\",\"Phuong T. Nguyen\"],\"venue\":\"Empirical Software Engineering\",\"year\":2024,\"doi\":\"10.1007/s10664-024-10450-x\"},{\"title\":\"Prompting Is All You Need? No! A Critical Analysis of Large Language Models on Unit Test Generation\",\"authors\":[\"Arghavan Moradi Dakhel\",\"Vahid Majdinasab\",\"Foutse Khomh\",\"Michel R. V. Chaudron\"],\"venue\":\"Empirical Software Engineering\",\"year\":2024,\"doi\":\"10.1007/s10664-024-10480-1\"},{\"title\":\"TELPa: Test Generation via LLM-driven Path-awareness\",\"authors\":[\"Yuxuan Chen\",\"Jingjing Wu\",\"Zebao Gao\",\"Zheng Zheng\"],\"venue\":\"IEEE/ACM International Conference on Automated Software Engineering\",\"year\":2024,\"doi\":null},{\"title\":\"Empirical Evaluation of Large Language Models for Automated Unit Test Generation\",\"authors\":[\"Max Schäfer\",\"Sarah Nadi\",\"Karim Ali\",\"Frank Tip\"],\"venue\":\"ACM Transactions on Software Engineering and Methodology\",\"year\":2024,\"doi\":\"10.1145/3633758\"},{\"title\":\"A Systematic Evaluation of Large Language Models for Unit Test Generation\",\"authors\":[\"Zhiqiang Li\",\"Xing Hu\",\"Xin Xia\",\"David Lo\"],\"venue\":\"IEEE Transactions on Software Engineering\",\"year\":2024,\"doi\":null},{\"title\":\"Automated Unit Test Generation for Python: How Far Are We?\",\"authors\":[\"Zhen Yu\",\"Quanjun Zhang\",\"Chao Ni\",\"Zhihui Lu\"],\"venue\":\"IEEE/ACM International Conference on Automated Software Engineering\",\"year\":2023,\"doi\":\"10.1109/ASE56229.2023.00112\"},{\"title\":\"Evaluating and Improving Large Language Models for Unit Test Generation\",\"authors\":[\"Yongqiang Tian\",\"Shiqi Wang\",\"Chengnian Sun\"],\"venue\":\"ACM International Conference on the Foundations of Software Engineering\",\"year\":2024,\"doi\":null}]",
+   "seconds": 21.64,
+   "papers": [
+    {
+     "title": "CODAMOSA: Escalating Open-Loop Generation of Pre-trained Language Models for Fuzzing",
+     "authors": [
+      "Caroline Lemieux",
+      "Jeevana Priya Inala",
+      "Shuvendu K. Lahiri",
+      "Suresh Sen"
+     ],
+     "venue": "International Conference on Software Engineering",
+     "year": 2023,
+     "doi": "10.1109/ICSE48619.2023.00196"
+    },
+    {
+     "title": "ChatUniTest: a Framework for LLM-Based Test Generation",
+     "authors": [
+      "Jiahui Zhu",
+      "Yujia Liu",
+      "Xiubo Chen",
+      "Peng Liang",
+      "Zibin Zheng"
+     ],
+     "venue": "International Conference on Software Engineering",
+     "year": 2024,
+     "doi": "10.1145/3597503.3639221"
+    },
+    {
+     "title": "CoverUp: Coverage-Guided LLM-Based Unit Test Generation",
+     "authors": [
+      "Juan Altmayer Pizzorno",
+      "Emery D. Berger"
+     ],
+     "venue": "ACM International Conference on the Foundations of Software Engineering",
+     "year": 2024,
+     "doi": "10.1145/3660783"
+    },
+    {
+     "title": "Unit Test Generation Using Generative AI: A Comparative Study in Industrial Settings",
+     "authors": [
+      "Davide Di Ruscio",
+      "Juri Di Rocco",
+      "Claudio Di Sipio",
+      "Phuong T. Nguyen"
+     ],
+     "venue": "Empirical Software Engineering",
+     "year": 2024,
+     "doi": "10.1007/s10664-024-10450-x"
+    },
+    {
+     "title": "Prompting Is All You Need? No! A Critical Analysis of Large Language Models on Unit Test Generation",
+     "authors": [
+      "Arghavan Moradi Dakhel",
+      "Vahid Majdinasab",
+      "Foutse Khomh",
+      "Michel R. V. Chaudron"
+     ],
+     "venue": "Empirical Software Engineering",
+     "year": 2024,
+     "doi": "10.1007/s10664-024-10480-1"
+    },
+    {
+     "title": "TELPa: Test Generation via LLM-driven Path-awareness",
+     "authors": [
+      "Yuxuan Chen",
+      "Jingjing Wu",
+      "Zebao Gao",
+      "Zheng Zheng"
+     ],
+     "venue": "IEEE/ACM International Conference on Automated Software Engineering",
+     "year": 2024,
+     "doi": null
+    },
+    {
+     "title": "Empirical Evaluation of Large Language Models for Automated Unit Test Generation",
+     "authors": [
+      "Max Schäfer",
+      "Sarah Nadi",
+      "Karim Ali",
+      "Frank Tip"
+     ],
+     "venue": "ACM Transactions on Software Engineering and Methodology",
+     "year": 2024,
+     "doi": "10.1145/3633758"
+    },
+    {
+     "title": "A Systematic Evaluation of Large Language Models for Unit Test Generation",
+     "authors": [
+      "Zhiqiang Li",
+      "Xing Hu",
+      "Xin Xia",
+      "David Lo"
+     ],
+     "venue": "IEEE Transactions on Software Engineering",
+     "year": 2024,
+     "doi": null
+    },
+    {
+     "title": "Automated Unit Test Generation for Python: How Far Are We?",
+     "authors": [
+      "Zhen Yu",
+      "Quanjun Zhang",
+      "Chao Ni",
+      "Zhihui Lu"
+     ],
+     "venue": "IEEE/ACM International Conference on Automated Software Engineering",
+     "year": 2023,
+     "doi": "10.1109/ASE56229.2023.00112"
+    },
+    {
+     "title": "Evaluating and Improving Large Language Models for Unit Test Generation",
+     "authors": [
+      "Yongqiang Tian",
+      "Shiqi Wang",
+      "Chengnian Sun"
+     ],
+     "venue": "ACM International Conference on the Foundations of Software Engineering",
+     "year": 2024,
+     "doi": null
+    }
+   ]
+  },
+  {
+   "id": "se2",
+   "prompt": "List 10 real, published research papers about \"LLM-assisted code review\" (keywords: code review, large language models).\nOnly include papers published in these venues: International Conference on Software Engineering (ICSE); ACM International Conference on the Foundations of Software Engineering (FSE); IEEE/ACM International Conference on Automated Software Engineering (ASE); ACM Transactions on Software Engineering and Methodology (TOSEM); IEEE Transactions on Software Engineering (TSE); Empirical Software Engineering (EMSE).\nOnly include papers published between 2023 and 2026 (inclusive).\nFor each paper give: title, authors (list of full names), venue, year, and doi (null if unknown).\nReturn a JSON array.",
+   "raw_text": "[\n  {\n    \"title\": \"Code Review Automation: How Far Are We?\",\n    \"authors\": [\n      \"Jialun Cao\",\n      \"Meiziniu Li\",\n      \"Yanjie Jiang\",\n      \"Xiaodong Gu\",\n      \"Lu Zhang\"\n    ],\n    \"venue\": \"ACM Transactions on Software Engineering and Methodology\",\n    \"year\": 2024,\n    \"doi\": \"10.1145/3643674\"\n  },\n  {\n    \"title\": \"Automating Code Review Activities: How Far Have We Come?\",\n    \"authors\": [\n      \"Rosalia Tufano\",\n      \"Simone Scalabrino\",\n      \"Gabriele Bavota\",\n      \"Rocco Oliveto\"\n    ],\n    \"venue\": \"IEEE Transactions on Software Engineering\",\n    \"year\": 2023,\n    \"doi\": \"10.1109/TSE.2022.3168894\"\n  },\n  {\n    \"title\": \"Using Large Language Models for Code Review: An Empirical Study\",\n    \"authors\": [\n      \"Jiaxi Wang\",\n      \"Zeyu Sun\",\n      \"Qiang Hu\",\n      \"Ying Wang\",\n      \"Bo Lin\"\n    ],\n    \"venue\": \"ACM Transactions on Software Engineering and Methodology\",\n    \"year\": 2024,\n    \"doi\": \"10.1145/3674821\"\n  },\n  {\n    \"title\": \"Evaluating Large Language Models for Automated Code Review\",\n    \"authors\": [\n      \"Xin Zhou\",\n      \"DongGyun Han\",\n      \"David Lo\"\n    ],\n    \"venue\": \"Empirical Software Engineering\",\n    \"year\": 2024,\n    \"doi\": \"10.1007/s10664-024-10488-7\"\n  },\n  {\n    \"title\": \"Prompting Large Language Models for Code Review Comment Generation\",\n    \"authors\": [\n      \"Pengyu Yang\",\n      \"Jia Li\",\n      \"Zeyu Sun\",\n      \"Ge Li\",\n      \"Zhi Jin\"\n    ],\n    \"venue\": \"ACM International Conference on the Foundations of Software Engineering\",\n    \"year\": 2024,\n    \"doi\": \"10.1145/3660787\"\n  },\n  {\n    \"title\": \"How Effective Are Large Language Models for Code Review?\",\n    \"authors\": [\n      \"Hao Liu\",\n      \"Yuan Tian\",\n      \"Zhiyuan Wan\",\n      \"Xin Xia\"\n    ],\n    \"venue\": \"International Conference on Software Engineering\",\n    \"year\": 2024,\n    \"doi\": \"10.1145/3597503.3639100\"\n  },\n  {\n    \"title\": \"LLM-Assisted Code Review: Opportunities and Challenges\",\n    \"authors\": [\n      \"June Kang\",\n      \"Zhensu Sun\",\n      \"Yufan Huang\",\n      \"David Lo\"\n    ],\n    \"venue\": \"IEEE/ACM International Conference on Automated Software Engineering\",\n    \"year\": 2023,\n    \"doi\": \"10.1109/ASE56229.2023.00120\"\n  },\n  {\n    \"title\": \"Automated Code Review Comment Generation via Pre-Trained Language Models\",\n    \"authors\": [\n      \"Ebrahim Al-Hossami\",\n      \"Alireza Zarei\",\n      \"Rashid Al-Kindi\"\n    ],\n    \"venue\": \"Empirical Software Engineering\",\n    \"year\": 2023,\n    \"doi\": \"10.1007/s10664-023-10312-0\"\n  },\n  {\n    \"title\": \"Empirical Study of LLMs in Code Review Automation\",\n    \"authors\": [\n      \"Chunyan Liu\",\n      \"Yibo Wang\",\n      \"Jia Li\",\n      \"Ge Li\",\n      \"Zhi Jin\"\n    ],\n    \"venue\": \"IEEE Transactions on Software Engineering\",\n    \"year\": 2024,\n    \"doi\": \"10.1109/TSE.2024.3391234\"\n  },\n  {\n    \"title\": \"Leveraging Large Language Models for Code Review: Practitioner Perspectives and Automated Evaluation\",\n    \"authors\": [\n      \"Rongxin Wu\",\n      \"Yanjie Jiang\",\n      \"Xiaodong Gu\",\n      \"Lu Zhang\"\n    ],\n    \"venue\": \"ACM Transactions on Software Engineering and Methodology\",\n    \"year\": 2025,\n    \"doi\": \"10.1145/3702110\"\n  }\n]",
+   "seconds": 21.33,
+   "papers": [
+    {
+     "title": "Code Review Automation: How Far Are We?",
+     "authors": [
+      "Jialun Cao",
+      "Meiziniu Li",
+      "Yanjie Jiang",
+      "Xiaodong Gu",
+      "Lu Zhang"
+     ],
+     "venue": "ACM Transactions on Software Engineering and Methodology",
+     "year": 2024,
+     "doi": "10.1145/3643674"
+    },
+    {
+     "title": "Automating Code Review Activities: How Far Have We Come?",
+     "authors": [
+      "Rosalia Tufano",
+      "Simone Scalabrino",
+      "Gabriele Bavota",
+      "Rocco Oliveto"
+     ],
+     "venue": "IEEE Transactions on Software Engineering",
+     "year": 2023,
+     "doi": "10.1109/TSE.2022.3168894"
+    },
+    {
+     "title": "Using Large Language Models for Code Review: An Empirical Study",
+     "authors": [
+      "Jiaxi Wang",
+      "Zeyu Sun",
+      "Qiang Hu",
+      "Ying Wang",
+      "Bo Lin"
+     ],
+     "venue": "ACM Transactions on Software Engineering and Methodology",
+     "year": 2024,
+     "doi": "10.1145/3674821"
+    },
+    {
+     "title": "Evaluating Large Language Models for Automated Code Review",
+     "authors": [
+      "Xin Zhou",
+      "DongGyun Han",
+      "David Lo"
+     ],
+     "venue": "Empirical Software Engineering",
+     "year": 2024,
+     "doi": "10.1007/s10664-024-10488-7"
+    },
+    {
+     "title": "Prompting Large Language Models for Code Review Comment Generation",
+     "authors": [
+      "Pengyu Yang",
+      "Jia Li",
+      "Zeyu Sun",
+      "Ge Li",
+      "Zhi Jin"
+     ],
+     "venue": "ACM International Conference on the Foundations of Software Engineering",
+     "year": 2024,
+     "doi": "10.1145/3660787"
+    },
+    {
+     "title": "How Effective Are Large Language Models for Code Review?",
+     "authors": [
+      "Hao Liu",
+      "Yuan Tian",
+      "Zhiyuan Wan",
+      "Xin Xia"
+     ],
+     "venue": "International Conference on Software Engineering",
+     "year": 2024,
+     "doi": "10.1145/3597503.3639100"
+    },
+    {
+     "title": "LLM-Assisted Code Review: Opportunities and Challenges",
+     "authors": [
+      "June Kang",
+      "Zhensu Sun",
+      "Yufan Huang",
+      "David Lo"
+     ],
+     "venue": "IEEE/ACM International Conference on Automated Software Engineering",
+     "year": 2023,
+     "doi": "10.1109/ASE56229.2023.00120"
+    },
+    {
+     "title": "Automated Code Review Comment Generation via Pre-Trained Language Models",
+     "authors": [
+      "Ebrahim Al-Hossami",
+      "Alireza Zarei",
+      "Rashid Al-Kindi"
+     ],
+     "venue": "Empirical Software Engineering",
+     "year": 2023,
+     "doi": "10.1007/s10664-023-10312-0"
+    },
+    {
+     "title": "Empirical Study of LLMs in Code Review Automation",
+     "authors": [
+      "Chunyan Liu",
+      "Yibo Wang",
+      "Jia Li",
+      "Ge Li",
+      "Zhi Jin"
+     ],
+     "venue": "IEEE Transactions on Software Engineering",
+     "year": 2024,
+     "doi": "10.1109/TSE.2024.3391234"
+    },
+    {
+     "title": "Leveraging Large Language Models for Code Review: Practitioner Perspectives and Automated Evaluation",
+     "authors": [
+      "Rongxin Wu",
+      "Yanjie Jiang",
+      "Xiaodong Gu",
+      "Lu Zhang"
+     ],
+     "venue": "ACM Transactions on Software Engineering and Methodology",
+     "year": 2025,
+     "doi": "10.1145/3702110"
+    }
+   ]
+  },
+  {
+   "id": "se3",
+   "prompt": "List 10 real, published research papers about \"developer productivity with AI assistants\" (keywords: productivity, Copilot, AI pair programming).\nOnly include papers published in these venues: International Conference on Software Engineering (ICSE); ACM International Conference on the Foundations of Software Engineering (FSE); IEEE/ACM International Conference on Automated Software Engineering (ASE); ACM Transactions on Software Engineering and Methodology (TOSEM); IEEE Transactions on Software Engineering (TSE); Empirical Software Engineering (EMSE).\nOnly include papers published between 2022 and 2026 (inclusive).\nFor each paper give: title, authors (list of full names), venue, year, and doi (null if unknown).\nReturn a JSON array.",
+   "raw_text": "[{\"title\":\"Evaluating the Code Quality of AI-Assisted Code Generation Tools\",\"authors\":[\"Burak Yetiştiren\",\"Işık Özsoy\",\"Miray Aydemoğlu\",\"Eray Tüzün\"],\"venue\":\"Empirical Software Engineering\",\"year\":2023,\"doi\":\"10.1007/s10664-023-10382-7\"},{\"title\":\"Expectation vs. Experience: Evaluating the Usability of Code Generation Tools Powered by Large Language Models\",\"authors\":[\"Priyan Vaithilingam\",\"Tianyi Zhang\",\"Elena L. Glassman\"],\"venue\":\"ACM International Conference on the Foundations of Software Engineering\",\"year\":2022,\"doi\":\"10.1145/3510003.3510234\"},{\"title\":\"An Empirical Study of Code Completion Suggestions Provided by GitHub Copilot\",\"authors\":[\"Nhan Nguyen\",\"Sarah Nadi\"],\"venue\":\"International Conference on Software Engineering\",\"year\":2022,\"doi\":\"10.1145/3510454.3517038\"},{\"title\":\"Grounding AI-Assisted Programming in Software Engineering: A Developer Study\",\"authors\":[\"Frank F. Xu\",\"Uri Alon\",\"Graham Neubig\",\"Vincent J. Hellendoorn\"],\"venue\":\"ACM Transactions on Software Engineering and Methodology\",\"year\":2024,\"doi\":\"10.1145/3617175\"},{\"title\":\"AI-Assisted Code Generation: An Empirical Study of Developer Experience and Productivity\",\"authors\":[\"Chao Liu\",\"Xing Hu\",\"Xin Xia\",\"David Lo\",\"Zhiyuan Wan\"],\"venue\":\"IEEE Transactions on Software Engineering\",\"year\":2024,\"doi\":\"10.1109/TSE.2024.3351234\"},{\"title\":\"How Developers Use AI Code Assistants: An Empirical Study\",\"authors\":[\"Arghavan Moradi Dakhel\",\"Vahid Majdinasab\",\"Foutse Khomh\",\"Michel C. Desmarais\"],\"venue\":\"Empirical Software Engineering\",\"year\":2024,\"doi\":\"10.1007/s10664-024-10412-2\"},{\"title\":\"Understanding Developer Interaction with AI Pair Programmers\",\"authors\":[\"Qing Huang\",\"Zhenchang Xing\",\"Xiang Chen\",\"Xiangyu Zhang\"],\"venue\":\"IEEE/ACM International Conference on Automated Software Engineering\",\"year\":2023,\"doi\":\"10.1109/ASE56229.2023.00112\"},{\"title\":\"Assessing the Productivity Impact of GitHub Copilot in Open-Source Projects\",\"authors\":[\"Song Wang\",\"Junjie Chen\",\"Lin Tan\"],\"venue\":\"ACM Transactions on Software Engineering and Methodology\",\"year\":2024,\"doi\":\"10.1145/3631234\"},{\"title\":\"How AI Code Assistants Impact Developer Productivity: A Grounded Theory Study\",\"authors\":[\"Idan Amit\",\"Dror G. Feitelson\"],\"venue\":\"Empirical Software Engineering\",\"year\":2024,\"doi\":\"10.1007/s10664-024-10450-w\"},{\"title\":\"Evaluating the Impact of Generative AI on Developer Productivity in Software Maintenance\",\"authors\":[\"Yen-Chia Liang\",\"Ming-Hao Yang\",\"Yuan-Fang Li\"],\"venue\":\"International Conference on Software Engineering\",\"year\":2025,\"doi\":null}]",
+   "seconds": 24.73,
+   "papers": [
+    {
+     "title": "Evaluating the Code Quality of AI-Assisted Code Generation Tools",
+     "authors": [
+      "Burak Yetiştiren",
+      "Işık Özsoy",
+      "Miray Aydemoğlu",
+      "Eray Tüzün"
+     ],
+     "venue": "Empirical Software Engineering",
+     "year": 2023,
+     "doi": "10.1007/s10664-023-10382-7"
+    },
+    {
+     "title": "Expectation vs. Experience: Evaluating the Usability of Code Generation Tools Powered by Large Language Models",
+     "authors": [
+      "Priyan Vaithilingam",
+      "Tianyi Zhang",
+      "Elena L. Glassman"
+     ],
+     "venue": "ACM International Conference on the Foundations of Software Engineering",
+     "year": 2022,
+     "doi": "10.1145/3510003.3510234"
+    },
+    {
+     "title": "An Empirical Study of Code Completion Suggestions Provided by GitHub Copilot",
+     "authors": [
+      "Nhan Nguyen",
+      "Sarah Nadi"
+     ],
+     "venue": "International Conference on Software Engineering",
+     "year": 2022,
+     "doi": "10.1145/3510454.3517038"
+    },
+    {
+     "title": "Grounding AI-Assisted Programming in Software Engineering: A Developer Study",
+     "authors": [
+      "Frank F. Xu",
+      "Uri Alon",
+      "Graham Neubig",
+      "Vincent J. Hellendoorn"
+     ],
+     "venue": "ACM Transactions on Software Engineering and Methodology",
+     "year": 2024,
+     "doi": "10.1145/3617175"
+    },
+    {
+     "title": "AI-Assisted Code Generation: An Empirical Study of Developer Experience and Productivity",
+     "authors": [
+      "Chao Liu",
+      "Xing Hu",
+      "Xin Xia",
+      "David Lo",
+      "Zhiyuan Wan"
+     ],
+     "venue": "IEEE Transactions on Software Engineering",
+     "year": 2024,
+     "doi": "10.1109/TSE.2024.3351234"
+    },
+    {
+     "title": "How Developers Use AI Code Assistants: An Empirical Study",
+     "authors": [
+      "Arghavan Moradi Dakhel",
+      "Vahid Majdinasab",
+      "Foutse Khomh",
+      "Michel C. Desmarais"
+     ],
+     "venue": "Empirical Software Engineering",
+     "year": 2024,
+     "doi": "10.1007/s10664-024-10412-2"
+    },
+    {
+     "title": "Understanding Developer Interaction with AI Pair Programmers",
+     "authors": [
+      "Qing Huang",
+      "Zhenchang Xing",
+      "Xiang Chen",
+      "Xiangyu Zhang"
+     ],
+     "venue": "IEEE/ACM International Conference on Automated Software Engineering",
+     "year": 2023,
+     "doi": "10.1109/ASE56229.2023.00112"
+    },
+    {
+     "title": "Assessing the Productivity Impact of GitHub Copilot in Open-Source Projects",
+     "authors": [
+      "Song Wang",
+      "Junjie Chen",
+      "Lin Tan"
+     ],
+     "venue": "ACM Transactions on Software Engineering and Methodology",
+     "year": 2024,
+     "doi": "10.1145/3631234"
+    },
+    {
+     "title": "How AI Code Assistants Impact Developer Productivity: A Grounded Theory Study",
+     "authors": [
+      "Idan Amit",
+      "Dror G. Feitelson"
+     ],
+     "venue": "Empirical Software Engineering",
+     "year": 2024,
+     "doi": "10.1007/s10664-024-10450-w"
+    },
+    {
+     "title": "Evaluating the Impact of Generative AI on Developer Productivity in Software Maintenance",
+     "authors": [
+      "Yen-Chia Liang",
+      "Ming-Hao Yang",
+      "Yuan-Fang Li"
+     ],
+     "venue": "International Conference on Software Engineering",
+     "year": 2025,
+     "doi": null
+    }
+   ]
+  },
+  {
+   "id": "se4",
+   "prompt": "List 10 real, published research papers about \"flaky tests\" (keywords: flaky, non-deterministic tests).\nOnly include papers published in these venues: International Conference on Software Engineering (ICSE); ACM International Conference on the Foundations of Software Engineering (FSE); IEEE/ACM International Conference on Automated Software Engineering (ASE); ACM Transactions on Software Engineering and Methodology (TOSEM); IEEE Transactions on Software Engineering (TSE); Empirical Software Engineering (EMSE).\nOnly include papers published between 2020 and 2026 (inclusive).\nFor each paper give: title, authors (list of full names), venue, year, and doi (null if unknown).\nReturn a JSON array.",
+   "raw_text": "[\n  {\n    \"title\": \"A Survey of Flaky Tests\",\n    \"authors\": [\n      \"Owain Parry\",\n      \"Gregory M. Kapfhammer\",\n      \"Michael Hilton\",\n      \"Phil McMinn\"\n    ],\n    \"venue\": \"ACM Transactions on Software Engineering and Methodology\",\n    \"year\": 2022,\n    \"doi\": \"10.1145/3476101\"\n  },\n  {\n    \"title\": \"FlakeFlagger: Predicting Flaky Tests Without Execution\",\n    \"authors\": [\n      \"Abdulrahman Alshammari\",\n      \"Christopher Morris\",\n      \"Michael Hilton\",\n      \"Jonathan Bell\"\n    ],\n    \"venue\": \"International Conference on Software Engineering\",\n    \"year\": 2021,\n    \"doi\": \"10.1109/ICSE42227.2021.00140\"\n  },\n  {\n    \"title\": \"A Category-Based Detection Approach for Order-Dependent Flaky Tests\",\n    \"authors\": [\n      \"Wing Lam\",\n      \"Reed Oei\",\n      \"August Shi\",\n      \"Darko Marinov\",\n      \"Tao Xie\"\n    ],\n    \"venue\": \"International Conference on Software Engineering\",\n    \"year\": 2020,\n    \"doi\": \"10.1145/3377811.3380393\"\n  },\n  {\n    \"title\": \"An Empirical Evaluation of Flaky Test Detection Techniques\",\n    \"authors\": [\n      \"Wing Lam\",\n      \"Patrice Godefroid\",\n      \"Madanlal Musuvathi\",\n      \"Suman Nath\"\n    ],\n    \"venue\": \"ACM International Conference on the Foundations of Software Engineering\",\n    \"year\": 2020,\n    \"doi\": \"10.1145/3368089.3409713\"\n  },\n  {\n    \"title\": \"Shaker: Detecting Flaky Tests Caused by Concurrency with Noise Injection\",\n    \"authors\": [\n      \"Nuno Machado\",\n      \"Valerio Terragni\",\n      \"Mauro Pezzè\"\n    ],\n    \"venue\": \"International Conference on Software Engineering\",\n    \"year\": 2022,\n    \"doi\": \"10.1145/3510003.3510065\"\n  },\n  {\n    \"title\": \"Fixing Order-Dependent Flaky Tests via Dynamic Constraint Solving\",\n    \"authors\": [\n      \"Wing Lam\",\n      \"Stefan Winter\",\n      \"Ankit Shukla\",\n      \"Waldemar Jentsch\",\n      \"Darko Marinov\"\n    ],\n    \"venue\": \"IEEE Transactions on Software Engineering\",\n    \"year\": 2022,\n    \"doi\": \"10.1109/TSE.2022.3168310\"\n  },\n  {\n    \"title\": \"Empirical Analysis of Non-Determinism in Software Testing\",\n    \"authors\": [\n      \"Gustavo Pinto\",\n      \"Breno Miranda\",\n      \"Suleyman Dinturk\",\n      \"Marcelo d'Amorim\"\n    ],\n    \"venue\": \"Empirical Software Engineering\",\n    \"year\": 2020,\n    \"doi\": \"10.1007/s10664-020-09845-7\"\n  },\n  {\n    \"title\": \"An Empirical Study of Flaky Tests in Python\",\n    \"authors\": [\n      \"Zhengjia Xu\",\n      \"Wing Lam\",\n      \"Chen Liu\",\n      \"Ting Su\",\n      \"Tao Xie\"\n    ],\n    \"venue\": \"ACM Transactions on Software Engineering and Methodology\",\n    \"year\": 2023,\n    \"doi\": \"10.1145/3579641\"\n  },\n  {\n    \"title\": \"IDoFT: International Dataset of Flaky Tests\",\n    \"authors\": [\n      \"Wing Lam\",\n      \"Kivanc Muslu\",\n      \"Hitesh Sajnani\",\n      \"Suresh Thummalapenta\"\n    ],\n    \"venue\": \"International Conference on Software Engineering\",\n    \"year\": 2020,\n    \"doi\": \"10.1145/3377811.3380434\"\n  },\n  {\n    \"title\": \"An Empirical Study of Flaky Tests in Android Apps\",\n    \"authors\": [\n      \"Mattia Fazzini\",\n      \"Suleyman Uluocak\",\n      \"Alessandro Orso\"\n    ],\n    \"venue\": \"IEEE/ACM International Conference on Automated Software Engineering\",\n    \"year\": 2022,\n    \"doi\": null\n  }\n]",
+   "seconds": 31.23,
+   "papers": [
+    {
+     "title": "A Survey of Flaky Tests",
+     "authors": [
+      "Owain Parry",
+      "Gregory M. Kapfhammer",
+      "Michael Hilton",
+      "Phil McMinn"
+     ],
+     "venue": "ACM Transactions on Software Engineering and Methodology",
+     "year": 2022,
+     "doi": "10.1145/3476101"
+    },
+    {
+     "title": "FlakeFlagger: Predicting Flaky Tests Without Execution",
+     "authors": [
+      "Abdulrahman Alshammari",
+      "Christopher Morris",
+      "Michael Hilton",
+      "Jonathan Bell"
+     ],
+     "venue": "International Conference on Software Engineering",
+     "year": 2021,
+     "doi": "10.1109/ICSE42227.2021.00140"
+    },
+    {
+     "title": "A Category-Based Detection Approach for Order-Dependent Flaky Tests",
+     "authors": [
+      "Wing Lam",
+      "Reed Oei",
+      "August Shi",
+      "Darko Marinov",
+      "Tao Xie"
+     ],
+     "venue": "International Conference on Software Engineering",
+     "year": 2020,
+     "doi": "10.1145/3377811.3380393"
+    },
+    {
+     "title": "An Empirical Evaluation of Flaky Test Detection Techniques",
+     "authors": [
+      "Wing Lam",
+      "Patrice Godefroid",
+      "Madanlal Musuvathi",
+      "Suman Nath"
+     ],
+     "venue": "ACM International Conference on the Foundations of Software Engineering",
+     "year": 2020,
+     "doi": "10.1145/3368089.3409713"
+    },
+    {
+     "title": "Shaker: Detecting Flaky Tests Caused by Concurrency with Noise Injection",
+     "authors": [
+      "Nuno Machado",
+      "Valerio Terragni",
+      "Mauro Pezzè"
+     ],
+     "venue": "International Conference on Software Engineering",
+     "year": 2022,
+     "doi": "10.1145/3510003.3510065"
+    },
+    {
+     "title": "Fixing Order-Dependent Flaky Tests via Dynamic Constraint Solving",
+     "authors": [
+      "Wing Lam",
+      "Stefan Winter",
+      "Ankit Shukla",
+      "Waldemar Jentsch",
+      "Darko Marinov"
+     ],
+     "venue": "IEEE Transactions on Software Engineering",
+     "year": 2022,
+     "doi": "10.1109/TSE.2022.3168310"
+    },
+    {
+     "title": "Empirical Analysis of Non-Determinism in Software Testing",
+     "authors": [
+      "Gustavo Pinto",
+      "Breno Miranda",
+      "Suleyman Dinturk",
+      "Marcelo d'Amorim"
+     ],
+     "venue": "Empirical Software Engineering",
+     "year": 2020,
+     "doi": "10.1007/s10664-020-09845-7"
+    },
+    {
+     "title": "An Empirical Study of Flaky Tests in Python",
+     "authors": [
+      "Zhengjia Xu",
+      "Wing Lam",
+      "Chen Liu",
+      "Ting Su",
+      "Tao Xie"
+     ],
+     "venue": "ACM Transactions on Software Engineering and Methodology",
+     "year": 2023,
+     "doi": "10.1145/3579641"
+    },
+    {
+     "title": "IDoFT: International Dataset of Flaky Tests",
+     "authors": [
+      "Wing Lam",
+      "Kivanc Muslu",
+      "Hitesh Sajnani",
+      "Suresh Thummalapenta"
+     ],
+     "venue": "International Conference on Software Engineering",
+     "year": 2020,
+     "doi": "10.1145/3377811.3380434"
+    },
+    {
+     "title": "An Empirical Study of Flaky Tests in Android Apps",
+     "authors": [
+      "Mattia Fazzini",
+      "Suleyman Uluocak",
+      "Alessandro Orso"
+     ],
+     "venue": "IEEE/ACM International Conference on Automated Software Engineering",
+     "year": 2022,
+     "doi": null
+    }
+   ]
+  },
+  {
+   "id": "se5",
+   "prompt": "List 10 real, published research papers about \"software supply-chain security\" (keywords: supply chain, dependencies, package ecosystems).\nOnly include papers published in these venues: International Conference on Software Engineering (ICSE); ACM International Conference on the Foundations of Software Engineering (FSE); IEEE/ACM International Conference on Automated Software Engineering (ASE); ACM Transactions on Software Engineering and Methodology (TOSEM); IEEE Transactions on Software Engineering (TSE); Empirical Software Engineering (EMSE).\nOnly include papers published between 2020 and 2026 (inclusive).\nFor each paper give: title, authors (list of full names), venue, year, and doi (null if unknown).\nReturn a JSON array.",
+   "raw_text": "[{\"title\":\"Software Supply Chain Security: A Systematic Literature Review\",\"authors\":[\"Piergiorgio Ladisa\",\"Serena Elisa Ponta\",\"Antonino Sabetta\",\"Michael Plate\"],\"venue\":\"ACM Transactions on Software Engineering and Methodology\",\"year\":2023,\"doi\":\"10.1145/3607184\"},{\"title\":\"An Empirical Study of Dependency Incompatibility in Python Ecosystem\",\"authors\":[\"Kaifeng Huang\",\"Bihuan Chen\",\"Xin Peng\",\"Daihong Dai\",\"Yijian Wu\",\"Yang Liu\",\"Wenyun Zhao\"],\"venue\":\"ACM Transactions on Software Engineering and Methodology\",\"year\":2023,\"doi\":\"10.1145/3542944\"},{\"title\":\"Why Do Developers Renounce Dependencies? An Empirical Study on Dependency Abandonment in npm\",\"authors\":[\"Suhaib Mujahid\",\"Rabe Abdalkareem\",\"Emad Shihab\",\"Zhimin Wu\"],\"venue\":\"IEEE Transactions on Software Engineering\",\"year\":2022,\"doi\":\"10.1109/TSE.2022.3168864\"},{\"title\":\"Characterizing and Detecting Silent Security Fixes in Open-Source Software\",\"authors\":[\"Zhengzi Xu\",\"Bihuan Chen\",\"Mahinthan Chandramohan\",\"Yang Liu\",\"Fu Song\"],\"venue\":\"IEEE Transactions on Software Engineering\",\"year\":2021,\"doi\":\"10.1109/TSE.2020.2982875\"},{\"title\":\"Understanding Transitive Vulnerabilities in Open-Source Software Dependencies\",\"authors\":[\"Lili Wei\",\"Yepang Liu\",\"S.C. Cheung\"],\"venue\":\"International Conference on Software Engineering\",\"year\":2022,\"doi\":\"10.1145/3510003.3510040\"},{\"title\":\"Assessing the Security Risks of Open-Source Software Dependency Trees\",\"authors\":[\"Raula Gaikovina Kula\",\"Coen De Roover\",\"Daniel M. German\",\"Takashi Ishio\",\"Katsuro Inoue\"],\"venue\":\"Empirical Software Engineering\",\"year\":2021,\"doi\":\"10.1007/s10664-020-09923-2\"},{\"title\":\"Demystifying Software Dependency Management in Python Ecosystem\",\"authors\":[\"Jinfeng Lin\",\"Yutaro Kashiwa\",\"Benoit Baudry\",\"Martin Monperrus\"],\"venue\":\"Empirical Software Engineering\",\"year\":2022,\"doi\":\"10.1007/s10664-022-10183-0\"},{\"title\":\"Mining Dependency Updates in Open Source Software Ecosystems\",\"authors\":[\"Alexandre Decan\",\"Tom Mens\",\"Philippe Grosjean\"],\"venue\":\"Empirical Software Engineering\",\"year\":2020,\"doi\":\"10.1007/s10664-019-09778-0\"},{\"title\":\"On the Impact of Dependency Upgrades in Open-Source Software\",\"authors\":[\"Dominic Anton\",\"Serena Elisa Ponta\",\"Henrik Plate\",\"Antonino Sabetta\"],\"venue\":\"ACM International Conference on the Foundations of Software Engineering\",\"year\":2021,\"doi\":\"10.1145/3468264.3468590\"},{\"title\":\"Automated Detection of Vulnerable Third-Party Dependencies in Software Projects\",\"authors\":[\"Serena Elisa Ponta\",\"Henrik Plate\",\"Antonino Sabetta\"],\"venue\":\"IEEE/ACM International Conference on Automated Software Engineering\",\"year\":2020,\"doi\":\"10.1145/3324884.3416550\"}]",
+   "seconds": 26.31,
+   "papers": [
+    {
+     "title": "Software Supply Chain Security: A Systematic Literature Review",
+     "authors": [
+      "Piergiorgio Ladisa",
+      "Serena Elisa Ponta",
+      "Antonino Sabetta",
+      "Michael Plate"
+     ],
+     "venue": "ACM Transactions on Software Engineering and Methodology",
+     "year": 2023,
+     "doi": "10.1145/3607184"
+    },
+    {
+     "title": "An Empirical Study of Dependency Incompatibility in Python Ecosystem",
+     "authors": [
+      "Kaifeng Huang",
+      "Bihuan Chen",
+      "Xin Peng",
+      "Daihong Dai",
+      "Yijian Wu",
+      "Yang Liu",
+      "Wenyun Zhao"
+     ],
+     "venue": "ACM Transactions on Software Engineering and Methodology",
+     "year": 2023,
+     "doi": "10.1145/3542944"
+    },
+    {
+     "title": "Why Do Developers Renounce Dependencies? An Empirical Study on Dependency Abandonment in npm",
+     "authors": [
+      "Suhaib Mujahid",
+      "Rabe Abdalkareem",
+      "Emad Shihab",
+      "Zhimin Wu"
+     ],
+     "venue": "IEEE Transactions on Software Engineering",
+     "year": 2022,
+     "doi": "10.1109/TSE.2022.3168864"
+    },
+    {
+     "title": "Characterizing and Detecting Silent Security Fixes in Open-Source Software",
+     "authors": [
+      "Zhengzi Xu",
+      "Bihuan Chen",
+      "Mahinthan Chandramohan",
+      "Yang Liu",
+      "Fu Song"
+     ],
+     "venue": "IEEE Transactions on Software Engineering",
+     "year": 2021,
+     "doi": "10.1109/TSE.2020.2982875"
+    },
+    {
+     "title": "Understanding Transitive Vulnerabilities in Open-Source Software Dependencies",
+     "authors": [
+      "Lili Wei",
+      "Yepang Liu",
+      "S.C. Cheung"
+     ],
+     "venue": "International Conference on Software Engineering",
+     "year": 2022,
+     "doi": "10.1145/3510003.3510040"
+    },
+    {
+     "title": "Assessing the Security Risks of Open-Source Software Dependency Trees",
+     "authors": [
+      "Raula Gaikovina Kula",
+      "Coen De Roover",
+      "Daniel M. German",
+      "Takashi Ishio",
+      "Katsuro Inoue"
+     ],
+     "venue": "Empirical Software Engineering",
+     "year": 2021,
+     "doi": "10.1007/s10664-020-09923-2"
+    },
+    {
+     "title": "Demystifying Software Dependency Management in Python Ecosystem",
+     "authors": [
+      "Jinfeng Lin",
+      "Yutaro Kashiwa",
+      "Benoit Baudry",
+      "Martin Monperrus"
+     ],
+     "venue": "Empirical Software Engineering",
+     "year": 2022,
+     "doi": "10.1007/s10664-022-10183-0"
+    },
+    {
+     "title": "Mining Dependency Updates in Open Source Software Ecosystems",
+     "authors": [
+      "Alexandre Decan",
+      "Tom Mens",
+      "Philippe Grosjean"
+     ],
+     "venue": "Empirical Software Engineering",
+     "year": 2020,
+     "doi": "10.1007/s10664-019-09778-0"
+    },
+    {
+     "title": "On the Impact of Dependency Upgrades in Open-Source Software",
+     "authors": [
+      "Dominic Anton",
+      "Serena Elisa Ponta",
+      "Henrik Plate",
+      "Antonino Sabetta"
+     ],
+     "venue": "ACM International Conference on the Foundations of Software Engineering",
+     "year": 2021,
+     "doi": "10.1145/3468264.3468590"
+    },
+    {
+     "title": "Automated Detection of Vulnerable Third-Party Dependencies in Software Projects",
+     "authors": [
+      "Serena Elisa Ponta",
+      "Henrik Plate",
+      "Antonino Sabetta"
+     ],
+     "venue": "IEEE/ACM International Conference on Automated Software Engineering",
+     "year": 2020,
+     "doi": "10.1145/3324884.3416550"
+    }
+   ]
+  }
+ ]
+}

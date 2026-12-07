@@ -1,0 +1,3471 @@
+{
+ "meta": {
+  "count": 36,
+  "page": 1,
+  "per_page": 100,
+  "cost_usd": 0.0001
+ },
+ "results": [
+  {
+   "id": "https://openalex.org/W4401379837",
+   "doi": "https://doi.org/10.1145/3632620.3671116",
+   "title": "The Widening Gap: The Benefits and Harms of Generative AI for Novice Programmers",
+   "publication_year": 2024,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5065053503",
+      "display_name": "James E. Prather",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-2807-6042",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2807-6042"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I60205797",
+       "display_name": "Abilene Christian University",
+       "ror": "https://ror.org/004srrf86",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I60205797"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "James Prather",
+     "raw_affiliation_strings": [
+      "Abilene Christian University, United States of America"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0003-2807-6042",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Abilene Christian University, United States of America",
+       "institution_ids": [
+        "https://openalex.org/I60205797"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5071345488",
+      "display_name": "Brent N. Reeves",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-5781-1136",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-5781-1136"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I60205797",
+       "display_name": "Abilene Christian University",
+       "ror": "https://ror.org/004srrf86",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I60205797"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Brent N Reeves",
+     "raw_affiliation_strings": [
+      "Abilene Christian University, USA"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0001-5781-1136",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Abilene Christian University, USA",
+       "institution_ids": [
+        "https://openalex.org/I60205797"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5041367899",
+      "display_name": "Juho Leinonen",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-6829-9449",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-6829-9449"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I9927081",
+       "display_name": "Aalto University",
+       "ror": "https://ror.org/020hwjq30",
+       "country_code": "FI",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I9927081"
+       ]
+      }
+     ],
+     "countries": [
+      "FI"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Juho Leinonen",
+     "raw_affiliation_strings": [
+      "Aalto University, Finland"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0001-6829-9449",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Aalto University, Finland",
+       "institution_ids": [
+        "https://openalex.org/I9927081"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5042822346",
+      "display_name": "Stephen MacNeil",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-2781-6619",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2781-6619"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I84392919",
+       "display_name": "Temple University",
+       "ror": "https://ror.org/00kx1jb78",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I84392919"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Stephen MacNeil",
+     "raw_affiliation_strings": [
+      "Temple University, United States of America"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0003-2781-6619",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Temple University, United States of America",
+       "institution_ids": [
+        "https://openalex.org/I84392919"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5030533178",
+      "display_name": "Arisoa S. Randrianasolo",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-2481-1820",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2481-1820"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I60205797",
+       "display_name": "Abilene Christian University",
+       "ror": "https://ror.org/004srrf86",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I60205797"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Arisoa S Randrianasolo",
+     "raw_affiliation_strings": [
+      "Abilene Christian University, USA"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0003-2481-1820",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Abilene Christian University, USA",
+       "institution_ids": [
+        "https://openalex.org/I60205797"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5054692443",
+      "display_name": "Brett A. Becker",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-1446-647X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1446-647X"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I100930933",
+       "display_name": "University College Dublin",
+       "ror": "https://ror.org/05m7pjf47",
+       "country_code": "IE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I100930933"
+       ]
+      }
+     ],
+     "countries": [
+      "IE"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Brett A. Becker",
+     "raw_affiliation_strings": [
+      "University College Dublin, Ireland"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0003-1446-647X",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "University College Dublin, Ireland",
+       "institution_ids": [
+        "https://openalex.org/I100930933"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5032143740",
+      "display_name": "Bailey Kimmel",
+      "type": null,
+      "orcid": "https://orcid.org/0009-0000-6655-0564",
+      "observed_orcids": [
+       "https://orcid.org/0009-0000-6655-0564"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I60205797",
+       "display_name": "Abilene Christian University",
+       "ror": "https://ror.org/004srrf86",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I60205797"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Bailey Kimmel",
+     "raw_affiliation_strings": [
+      "Abilene Christian University, USA"
+     ],
+     "raw_orcid": "https://orcid.org/0009-0000-6655-0564",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Abilene Christian University, USA",
+       "institution_ids": [
+        "https://openalex.org/I60205797"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5098937121",
+      "display_name": "Jared Wright",
+      "type": null,
+      "orcid": "https://orcid.org/0009-0000-0255-8989",
+      "observed_orcids": [
+       "https://orcid.org/0009-0000-0255-8989"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I60205797",
+       "display_name": "Abilene Christian University",
+       "ror": "https://ror.org/004srrf86",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I60205797"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Jared Wright",
+     "raw_affiliation_strings": [
+      "Abilene Christian University, USA"
+     ],
+     "raw_orcid": "https://orcid.org/0009-0000-0255-8989",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Abilene Christian University, USA",
+       "institution_ids": [
+        "https://openalex.org/I60205797"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5098937122",
+      "display_name": "Ben Briggs",
+      "type": null,
+      "orcid": "https://orcid.org/0009-0001-8001-4714",
+      "observed_orcids": [
+       "https://orcid.org/0009-0001-8001-4714"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I60205797",
+       "display_name": "Abilene Christian University",
+       "ror": "https://ror.org/004srrf86",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I60205797"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Ben Briggs",
+     "raw_affiliation_strings": [
+      "Abilene Christian University, USA"
+     ],
+     "raw_orcid": "https://orcid.org/0009-0001-8001-4714",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Abilene Christian University, USA",
+       "institution_ids": [
+        "https://openalex.org/I60205797"
+       ]
+      }
+     ]
+    }
+   ],
+   "abstract_inverted_index": {
+    "Novice": [
+     0
+    ],
+    "programmers": [
+     1
+    ],
+    "often": [
+     2,
+     238
+    ],
+    "struggle": [
+     3,
+     182
+    ],
+    "through": [
+     4
+    ],
+    "programming": [
+     5,
+     67,
+     80,
+     115,
+     155
+    ],
+    "problem": [
+     6,
+     38,
+     116,
+     244
+    ],
+    "solving": [
+     7,
+     117,
+     245
+    ],
+    "due": [
+     8
+    ],
+    "to": [
+     9,
+     77,
+     103,
+     185,
+     188,
+     195,
+     200,
+     271
+    ],
+    "a": [
+     10,
+     41,
+     109
+    ],
+    "lack": [
+     11
+    ],
+    "of": [
+     12,
+     36,
+     44,
+     54,
+     131,
+     149,
+     166,
+     259
+    ],
+    "metacognitive": [
+     13,
+     26,
+     219,
+     233
+    ],
+    "awareness": [
+     14
+    ],
+    "and": [
+     15,
+     90,
+     119,
+     135,
+     173,
+     197,
+     222,
+     229,
+     254,
+     277
+    ],
+    "strategies.": [
+     16
+    ],
+    "Previous": [
+     17
+    ],
+    "research": [
+     18
+    ],
+    "has": [
+     19,
+     100
+    ],
+    "shown": [
+     20
+    ],
+    "that": [
+     21,
+     112,
+     216,
+     223
+    ],
+    "novices": [
+     22,
+     64,
+     141
+    ],
+    "can": [
+     23,
+     73,
+     226
+    ],
+    "encounter": [
+     24
+    ],
+    "multiple": [
+     25
+    ],
+    "difficulties": [
+     27,
+     57,
+     220
+    ],
+    "while": [
+     28
+    ],
+    "programming,": [
+     29
+    ],
+    "such": [
+     30
+    ],
+    "as": [
+     31
+    ],
+    "forming": [
+     32
+    ],
+    "incorrect": [
+     33,
+     204
+    ],
+    "conceptual": [
+     34
+    ],
+    "models": [
+     35
+    ],
+    "the": [
+     37,
+     153,
+     164,
+     273
+    ],
+    "or": [
+     39,
+     203
+    ],
+    "having": [
+     40
+    ],
+    "false": [
+     42
+    ],
+    "sense": [
+     43
+    ],
+    "progress": [
+     45
+    ],
+    "after": [
+     46
+    ],
+    "testing": [
+     47
+    ],
+    "their": [
+     48,
+     60,
+     243
+    ],
+    "solution.": [
+     49
+    ],
+    "Novices": [
+     50
+    ],
+    "are": [
+     51,
+     58,
+     65,
+     142
+    ],
+    "typically": [
+     52
+    ],
+    "unaware": [
+     53
+    ],
+    "how": [
+     55,
+     140
+    ],
+    "these": [
+     56
+    ],
+    "hindering": [
+     59
+    ],
+    "progress.": [
+     61
+    ],
+    "Meanwhile,": [
+     62
+    ],
+    "many": [
+     63
+    ],
+    "now": [
+     66
+    ],
+    "with": [
+     68,
+     144,
+     256
+    ],
+    "generative": [
+     69
+    ],
+    "AI": [
+     70
+    ],
+    "(GenAI),": [
+     71
+    ],
+    "which": [
+     72
+    ],
+    "provide": [
+     74
+    ],
+    "complete": [
+     75
+    ],
+    "solutions": [
+     76
+    ],
+    "most": [
+     78
+    ],
+    "introductory": [
+     79
+    ],
+    "problems,": [
+     81
+    ],
+    "code": [
+     82,
+     191,
+     206
+    ],
+    "suggestions,": [
+     83
+    ],
+    "hints": [
+     84
+    ],
+    "for": [
+     85,
+     209,
+     280
+    ],
+    "next": [
+     86
+    ],
+    "steps": [
+     87
+    ],
+    "when": [
+     88
+    ],
+    "stuck,": [
+     89
+    ],
+    "explain": [
+     91
+    ],
+    "cryptic": [
+     92
+    ],
+    "error": [
+     93
+    ],
+    "messages.": [
+     94
+    ],
+    "Its": [
+     95
+    ],
+    "impact": [
+     96
+    ],
+    "on": [
+     97,
+     262
+    ],
+    "novice": [
+     98,
+     114,
+     274
+    ],
+    "metacognition": [
+     99
+    ],
+    "only": [
+     101
+    ],
+    "started": [
+     102
+    ],
+    "be": [
+     104
+    ],
+    "explored.": [
+     105
+    ],
+    "Here": [
+     106
+    ],
+    "we": [
+     107,
+     138,
+     268
+    ],
+    "replicate": [
+     108
+    ],
+    "previous": [
+     110
+    ],
+    "study": [
+     111
+    ],
+    "examined": [
+     113
+    ],
+    "behavior": [
+     118
+    ],
+    "extend": [
+     120
+    ],
+    "it": [
+     121
+    ],
+    "by": [
+     122
+    ],
+    "incorporating": [
+     123
+    ],
+    "GenAI": [
+     124,
+     145,
+     167,
+     187,
+     224,
+     275
+    ],
+    "tools.": [
+     125,
+     146
+    ],
+    "Through": [
+     126
+    ],
+    "21": [
+     127,
+     150
+    ],
+    "lab": [
+     128
+    ],
+    "sessions": [
+     129
+    ],
+    "consisting": [
+     130
+    ],
+    "participant": [
+     132
+    ],
+    "observation,": [
+     133
+    ],
+    "interview,": [
+     134
+    ],
+    "eye": [
+     136
+    ],
+    "tracking,": [
+     137
+    ],
+    "explore": [
+     139
+    ],
+    "coding": [
+     143
+    ],
+    "Although": [
+     147
+    ],
+    "20": [
+     148
+    ],
+    "students": [
+     151,
+     170,
+     178,
+     210,
+     237
+    ],
+    "completed": [
+     152
+    ],
+    "assigned": [
+     154
+    ],
+    "problem,": [
+     156
+    ],
+    "our": [
+     157,
+     213,
+     263
+    ],
+    "findings": [
+     158,
+     214
+    ],
+    "show": [
+     159
+    ],
+    "an": [
+     160,
+     257
+    ],
+    "unfortunate": [
+     161
+    ],
+    "divide": [
+     162
+    ],
+    "in": [
+     163
+    ],
+    "use": [
+     165,
+     186
+    ],
+    "tools": [
+     168
+    ],
+    "between": [
+     169
+    ],
+    "who": [
+     171,
+     179,
+     211
+    ],
+    "did": [
+     172,
+     174,
+     180
+    ],
+    "not": [
+     175,
+     181
+    ],
+    "struggle.": [
+     176
+    ],
+    "Some": [
+     177
+    ],
+    "were": [
+     183,
+     198
+    ],
+    "able": [
+     184,
+     199
+    ],
+    "accelerate,": [
+     189
+    ],
+    "creating": [
+     190
+    ],
+    "they": [
+     192,
+     248,
+     252
+    ],
+    "already": [
+     193
+    ],
+    "intended": [
+     194
+    ],
+    "make,": [
+     196
+    ],
+    "ignore": [
+     201
+    ],
+    "unhelpful": [
+     202
+    ],
+    "inline": [
+     205
+    ],
+    "suggestions.": [
+     207
+    ],
+    "But": [
+     208
+    ],
+    "struggled,": [
+     212
+    ],
+    "indicate": [
+     215
+    ],
+    "previously": [
+     217
+    ],
+    "known": [
+     218
+    ],
+    "persist,": [
+     221
+    ],
+    "unfortunately": [
+     225
+    ],
+    "compound": [
+     227
+    ],
+    "them": [
+     228
+    ],
+    "even": [
+     230
+    ],
+    "introduce": [
+     231
+    ],
+    "new": [
+     232
+    ],
+    "difficulties.": [
+     234
+    ],
+    "Furthermore,": [
+     235
+    ],
+    "struggling": [
+     236
+    ],
+    "expressed": [
+     239
+    ],
+    "cognitive": [
+     240
+    ],
+    "dissonance": [
+     241
+    ],
+    "about": [
+     242
+    ],
+    "ability,": [
+     246
+    ],
+    "thought": [
+     247
+    ],
+    "performed": [
+     249
+    ],
+    "better": [
+     250
+    ],
+    "than": [
+     251
+    ],
+    "did,": [
+     253
+    ],
+    "finished": [
+     255
+    ],
+    "illusion": [
+     258
+    ],
+    "competence.": [
+     260
+    ],
+    "Based": [
+     261
+    ],
+    "observations": [
+     264
+    ],
+    "from": [
+     265
+    ],
+    "both": [
+     266
+    ],
+    "groups,": [
+     267
+    ],
+    "propose": [
+     269
+    ],
+    "ways": [
+     270
+    ],
+    "scaffold": [
+     272
+    ],
+    "experience": [
+     276
+    ],
+    "make": [
+     278
+    ],
+    "suggestions": [
+     279
+    ],
+    "future": [
+     281
+    ],
+    "work.": [
+     282
+    ]
+   },
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://doi.org/10.1145/3632620.3671116",
+    "any_repository_has_fulltext": true
+   },
+   "primary_location": {
+    "id": "doi:10.1145/3632620.3671116",
+    "doi": "https://doi.org/10.1145/3632620.3671116",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1145/3632620.3671116",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S7407085948",
+     "display_name": "ACM Conference on International Computing Education Research (ICER)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310319798",
+     "host_organization_name": "Association for Computing Machinery",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319798"
+     ],
+     "host_organization_lineage_names": [
+      "Association for Computing Machinery"
+     ],
+     "type": "conference"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Proceedings of the 2024 ACM Conference on International Computing Education Research - Volume 1",
+    "raw_type": "proceedings-article"
+   },
+   "best_oa_location": {
+    "id": "doi:10.1145/3632620.3671116",
+    "doi": "https://doi.org/10.1145/3632620.3671116",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1145/3632620.3671116",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S7407085948",
+     "display_name": "ACM Conference on International Computing Education Research (ICER)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310319798",
+     "host_organization_name": "Association for Computing Machinery",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319798"
+     ],
+     "host_organization_lineage_names": [
+      "Association for Computing Machinery"
+     ],
+     "type": "conference"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Proceedings of the 2024 ACM Conference on International Computing Education Research - Volume 1",
+    "raw_type": "proceedings-article"
+   },
+   "type": "conference-paper"
+  },
+  {
+   "id": "https://openalex.org/W4401357303",
+   "doi": "https://doi.org/10.1145/3632620.3671103",
+   "title": "Evaluating Contextually Personalized Programming Exercises Created with Generative AI",
+   "publication_year": 2024,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5079892314",
+      "display_name": "Evanfiya Logacheva",
+      "type": null,
+      "orcid": "https://orcid.org/0009-0002-0962-9369",
+      "observed_orcids": [
+       "https://orcid.org/0009-0002-0962-9369"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I9927081",
+       "display_name": "Aalto University",
+       "ror": "https://ror.org/020hwjq30",
+       "country_code": "FI",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I9927081"
+       ]
+      }
+     ],
+     "countries": [
+      "FI"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Evanfiya Logacheva",
+     "raw_affiliation_strings": [
+      "Aalto University, Finland",
+      "Aalto University Espoo, Finland",
+      "University , , USA"
+     ],
+     "raw_orcid": "https://orcid.org/0009-0002-0962-9369",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Aalto University, Finland",
+       "institution_ids": [
+        "https://openalex.org/I9927081"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Aalto University Espoo, Finland",
+       "institution_ids": [
+        "https://openalex.org/I9927081"
+       ]
+      },
+      {
+       "raw_affiliation_string": "University , , USA",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5076828114",
+      "display_name": "Arto Hellas",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-6502-209X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-6502-209X"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I9927081",
+       "display_name": "Aalto University",
+       "ror": "https://ror.org/020hwjq30",
+       "country_code": "FI",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I9927081"
+       ]
+      }
+     ],
+     "countries": [
+      "FI"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Arto Hellas",
+     "raw_affiliation_strings": [
+      "Aalto University, Finland"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0001-6502-209X",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Aalto University, Finland",
+       "institution_ids": [
+        "https://openalex.org/I9927081"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5065053503",
+      "display_name": "James E. Prather",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-2807-6042",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2807-6042"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I60205797",
+       "display_name": "Abilene Christian University",
+       "ror": "https://ror.org/004srrf86",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I60205797"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "James Prather",
+     "raw_affiliation_strings": [
+      "Abilene Christian University, United States of America",
+      "University , , USA"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0003-2807-6042",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Abilene Christian University, United States of America",
+       "institution_ids": [
+        "https://openalex.org/I60205797"
+       ]
+      },
+      {
+       "raw_affiliation_string": "University , , USA",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5064114707",
+      "display_name": "Sami Sarsa",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-7277-9282",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-7277-9282"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I94722563",
+       "display_name": "University of Jyväskylä",
+       "ror": "https://ror.org/05n3dz165",
+       "country_code": "FI",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I94722563"
+       ]
+      }
+     ],
+     "countries": [
+      "FI"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Sami Sarsa",
+     "raw_affiliation_strings": [
+      "University of Jyväskylä, Finland"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-7277-9282",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "University of Jyväskylä, Finland",
+       "institution_ids": [
+        "https://openalex.org/I94722563"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5041367899",
+      "display_name": "Juho Leinonen",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-6829-9449",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-6829-9449"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I9927081",
+       "display_name": "Aalto University",
+       "ror": "https://ror.org/020hwjq30",
+       "country_code": "FI",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I9927081"
+       ]
+      }
+     ],
+     "countries": [
+      "FI"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Juho Leinonen",
+     "raw_affiliation_strings": [
+      "Aalto University, Finland",
+      "Aalto University Espoo, Finland",
+      "University , , USA"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0001-6829-9449",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Aalto University, Finland",
+       "institution_ids": [
+        "https://openalex.org/I9927081"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Aalto University Espoo, Finland",
+       "institution_ids": [
+        "https://openalex.org/I9927081"
+       ]
+      },
+      {
+       "raw_affiliation_string": "University , , USA",
+       "institution_ids": []
+      }
+     ]
+    }
+   ],
+   "abstract_inverted_index": {
+    "Programming": [
+     0
+    ],
+    "skills": [
+     1
+    ],
+    "are": [
+     2
+    ],
+    "typically": [
+     3
+    ],
+    "developed": [
+     4
+    ],
+    "through": [
+     5
+    ],
+    "completing": [
+     6
+    ],
+    "various": [
+     7
+    ],
+    "hands-on": [
+     8
+    ],
+    "exercises.": [
+     9,
+     83
+    ],
+    "Such": [
+     10
+    ],
+    "programming": [
+     11,
+     51,
+     82,
+     93,
+     113,
+     119,
+     183,
+     192
+    ],
+    "problems": [
+     12,
+     94,
+     184
+    ],
+    "can": [
+     13,
+     76,
+     185
+    ],
+    "be": [
+     14,
+     186
+    ],
+    "contextualized": [
+     15
+    ],
+    "to": [
+     16,
+     55,
+     89,
+     95,
+     190,
+     207
+    ],
+    "students’": [
+     17,
+     97
+    ],
+    "interests": [
+     18,
+     37,
+     98,
+     210
+    ],
+    "and": [
+     19,
+     38,
+     47,
+     61,
+     79,
+     99,
+     135,
+     148,
+     177,
+     211
+    ],
+    "cultural": [
+     20
+    ],
+    "backgrounds.": [
+     21
+    ],
+    "Prior": [
+     22
+    ],
+    "research": [
+     23
+    ],
+    "in": [
+     24,
+     109
+    ],
+    "educational": [
+     25,
+     212
+    ],
+    "psychology": [
+     26
+    ],
+    "has": [
+     27
+    ],
+    "demonstrated": [
+     28
+    ],
+    "that": [
+     29,
+     72,
+     115,
+     157,
+     181
+    ],
+    "context": [
+     30
+    ],
+    "personalization": [
+     31
+    ],
+    "of": [
+     32,
+     50,
+     126,
+     160,
+     203
+    ],
+    "exercises": [
+     33,
+     52,
+     120,
+     128,
+     147,
+     161
+    ],
+    "stimulates": [
+     34
+    ],
+    "learners’": [
+     35
+    ],
+    "situational": [
+     36
+    ],
+    "positively": [
+     39
+    ],
+    "affects": [
+     40
+    ],
+    "their": [
+     41,
+     149,
+     208
+    ],
+    "engagement.": [
+     42
+    ],
+    "However,": [
+     43
+    ],
+    "creating": [
+     44
+    ],
+    "a": [
+     45,
+     59,
+     87,
+     105,
+     187,
+     199
+    ],
+    "varied": [
+     46
+    ],
+    "comprehensive": [
+     48
+    ],
+    "set": [
+     49
+    ],
+    "for": [
+     53,
+     64
+    ],
+    "students": [
+     54,
+     134,
+     197
+    ],
+    "practice": [
+     56,
+     204
+    ],
+    "on": [
+     57,
+     104
+    ],
+    "is": [
+     58,
+     169
+    ],
+    "time-consuming": [
+     60
+    ],
+    "laborious": [
+     62
+    ],
+    "task": [
+     63
+    ],
+    "computer": [
+     65
+    ],
+    "science": [
+     66
+    ],
+    "educators.": [
+     67
+    ],
+    "Previous": [
+     68
+    ],
+    "studies": [
+     69
+    ],
+    "have": [
+     70
+    ],
+    "shown": [
+     71
+    ],
+    "large": [
+     73
+    ],
+    "language": [
+     74
+    ],
+    "models": [
+     75
+    ],
+    "generate": [
+     77
+    ],
+    "conceptually": [
+     78
+    ],
+    "contextually": [
+     80,
+     117
+    ],
+    "relevant": [
+     81
+    ],
+    "Thus,": [
+     84
+    ],
+    "they": [
+     85,
+     195
+    ],
+    "offer": [
+     86
+    ],
+    "possibility": [
+     88
+    ],
+    "automatically": [
+     90
+    ],
+    "produce": [
+     91
+    ],
+    "personalized": [
+     92,
+     118
+    ],
+    "fit": [
+     96
+    ],
+    "needs.": [
+     100,
+     213
+    ],
+    "This": [
+     101,
+     179
+    ],
+    "article": [
+     102
+    ],
+    "reports": [
+     103
+    ],
+    "user": [
+     106
+    ],
+    "study": [
+     107
+    ],
+    "conducted": [
+     108
+    ],
+    "an": [
+     110
+    ],
+    "elective": [
+     111
+    ],
+    "introductory": [
+     112,
+     191
+    ],
+    "course": [
+     114,
+     172
+    ],
+    "included": [
+     116
+    ],
+    "created": [
+     121,
+     146
+    ],
+    "with": [
+     122,
+     151,
+     163,
+     198
+    ],
+    "GPT-4.": [
+     123
+    ],
+    "The": [
+     124,
+     154
+    ],
+    "quality": [
+     125,
+     159
+    ],
+    "the": [
+     127,
+     133,
+     136,
+     145,
+     152,
+     158,
+     171
+    ],
+    "was": [
+     129,
+     165
+    ],
+    "evaluated": [
+     130
+    ],
+    "by": [
+     131
+    ],
+    "both": [
+     132
+    ],
+    "authors.": [
+     137
+    ],
+    "Additionally,": [
+     138
+    ],
+    "this": [
+     139
+    ],
+    "work": [
+     140
+    ],
+    "investigated": [
+     141
+    ],
+    "student": [
+     142
+    ],
+    "attitudes": [
+     143
+    ],
+    "towards": [
+     144
+    ],
+    "engagement": [
+     150
+    ],
+    "system.": [
+     153
+    ],
+    "results": [
+     155
+    ],
+    "demonstrate": [
+     156
+    ],
+    "generated": [
+     162
+    ],
+    "GPT-4": [
+     164
+    ],
+    "generally": [
+     166
+    ],
+    "high.": [
+     167
+    ],
+    "What": [
+     168
+    ],
+    "more,": [
+     170
+    ],
+    "participants": [
+     173
+    ],
+    "found": [
+     174
+    ],
+    "them": [
+     175
+    ],
+    "engaging": [
+     176
+    ],
+    "useful.": [
+     178
+    ],
+    "suggests": [
+     180
+    ],
+    "AI-generated": [
+     182
+    ],
+    "worthwhile": [
+     188
+    ],
+    "addition": [
+     189
+    ],
+    "courses,": [
+     193
+    ],
+    "as": [
+     194
+    ],
+    "provide": [
+     196
+    ],
+    "practically": [
+     200
+    ],
+    "unlimited": [
+     201
+    ],
+    "pool": [
+     202
+    ],
+    "material": [
+     205
+    ],
+    "tailored": [
+     206
+    ],
+    "personal": [
+     209
+    ]
+   },
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://doi.org/10.1145/3632620.3671103",
+    "any_repository_has_fulltext": true
+   },
+   "primary_location": {
+    "id": "doi:10.1145/3632620.3671103",
+    "doi": "https://doi.org/10.1145/3632620.3671103",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1145/3632620.3671103",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S7407085948",
+     "display_name": "ACM Conference on International Computing Education Research (ICER)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310319798",
+     "host_organization_name": "Association for Computing Machinery",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319798"
+     ],
+     "host_organization_lineage_names": [
+      "Association for Computing Machinery"
+     ],
+     "type": "conference"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Proceedings of the 2024 ACM Conference on International Computing Education Research - Volume 1",
+    "raw_type": "proceedings-article"
+   },
+   "best_oa_location": {
+    "id": "doi:10.1145/3632620.3671103",
+    "doi": "https://doi.org/10.1145/3632620.3671103",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1145/3632620.3671103",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S7407085948",
+     "display_name": "ACM Conference on International Computing Education Research (ICER)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310319798",
+     "host_organization_name": "Association for Computing Machinery",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319798"
+     ],
+     "host_organization_lineage_names": [
+      "Association for Computing Machinery"
+     ],
+     "type": "conference"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Proceedings of the 2024 ACM Conference on International Computing Education Research - Volume 1",
+    "raw_type": "proceedings-article"
+   },
+   "type": "conference-paper"
+  },
+  {
+   "id": "https://openalex.org/W4401357808",
+   "doi": "https://doi.org/10.1145/3632620.3671092",
+   "title": "Debugging with an AI Tutor: Investigating Novice Help-seeking Behaviors and Perceived Learning",
+   "publication_year": 2024,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5055783560",
+      "display_name": "Stephanie Yang",
+      "type": null,
+      "orcid": "https://orcid.org/0009-0006-7737-6729",
+      "observed_orcids": [
+       "https://orcid.org/0009-0006-7737-6729"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I136199984",
+       "display_name": "Harvard University",
+       "ror": "https://ror.org/03vek6s52",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Stephanie Yang",
+     "raw_affiliation_strings": [
+      "Harvard Graduate School of Education, United States"
+     ],
+     "raw_orcid": "https://orcid.org/0009-0006-7737-6729",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Harvard Graduate School of Education, United States",
+       "institution_ids": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5108771122",
+      "display_name": "Hanzhang Zhao",
+      "type": null,
+      "orcid": "https://orcid.org/0009-0001-7264-3588",
+      "observed_orcids": [
+       "https://orcid.org/0009-0001-7264-3588"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I136199984",
+       "display_name": "Harvard University",
+       "ror": "https://ror.org/03vek6s52",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Hanzhang Zhao",
+     "raw_affiliation_strings": [
+      "Harvard Graduate School of Education, USA"
+     ],
+     "raw_orcid": "https://orcid.org/0009-0001-7264-3588",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Harvard Graduate School of Education, USA",
+       "institution_ids": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5113322404",
+      "display_name": "Yudian Xu",
+      "type": null,
+      "orcid": "https://orcid.org/0009-0003-0650-2052",
+      "observed_orcids": [
+       "https://orcid.org/0009-0003-0650-2052"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I136199984",
+       "display_name": "Harvard University",
+       "ror": "https://ror.org/03vek6s52",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Yudian Xu",
+     "raw_affiliation_strings": [
+      "Harvard Graduate School of Education, USA"
+     ],
+     "raw_orcid": "https://orcid.org/0009-0003-0650-2052",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Harvard Graduate School of Education, USA",
+       "institution_ids": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5075352227",
+      "display_name": "Karen A. Brennan",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-0297-5413",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-0297-5413"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I136199984",
+       "display_name": "Harvard University",
+       "ror": "https://ror.org/03vek6s52",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Karen Brennan",
+     "raw_affiliation_strings": [
+      "Harvard Graduate School of Education, USA"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-0297-5413",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Harvard Graduate School of Education, USA",
+       "institution_ids": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5075953566",
+      "display_name": "Bertrand Schneider",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-0922-2593",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-0922-2593"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I136199984",
+       "display_name": "Harvard University",
+       "ror": "https://ror.org/03vek6s52",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Bertrand Schneider",
+     "raw_affiliation_strings": [
+      "Harvard Graduate School of Education, USA"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0003-0922-2593",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Harvard Graduate School of Education, USA",
+       "institution_ids": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ]
+    }
+   ],
+   "abstract_inverted_index": {
+    "Debugging": [
+     0
+    ],
+    "is": [
+     1
+    ],
+    "a": [
+     2,
+     52,
+     160
+    ],
+    "crucial": [
+     3
+    ],
+    "skill": [
+     4
+    ],
+    "for": [
+     5,
+     12,
+     28,
+     163,
+     195
+    ],
+    "programmers,": [
+     6
+    ],
+    "yet": [
+     7
+    ],
+    "it": [
+     8,
+     158
+    ],
+    "can": [
+     9
+    ],
+    "be": [
+     10
+    ],
+    "challenging": [
+     11
+    ],
+    "novices": [
+     13
+    ],
+    "to": [
+     14,
+     33,
+     199
+    ],
+    "learn.": [
+     15
+    ],
+    "The": [
+     16
+    ],
+    "introduction": [
+     17
+    ],
+    "of": [
+     18,
+     126
+    ],
+    "large": [
+     19
+    ],
+    "language": [
+     20
+    ],
+    "models": [
+     21
+    ],
+    "(LLMs)": [
+     22
+    ],
+    "has": [
+     23
+    ],
+    "opened": [
+     24
+    ],
+    "up": [
+     25
+    ],
+    "new": [
+     26
+    ],
+    "possibilities": [
+     27
+    ],
+    "providing": [
+     29
+    ],
+    "personalized": [
+     30
+    ],
+    "debugging": [
+     31,
+     58,
+     69,
+     117,
+     165
+    ],
+    "support": [
+     32,
+     200
+    ],
+    "students.": [
+     34
+    ],
+    "However,": [
+     35
+    ],
+    "concerns": [
+     36
+    ],
+    "have": [
+     37
+    ],
+    "been": [
+     38
+    ],
+    "raised": [
+     39
+    ],
+    "about": [
+     40
+    ],
+    "potential": [
+     41
+    ],
+    "student": [
+     42
+    ],
+    "over-reliance": [
+     43
+    ],
+    "on": [
+     44,
+     84,
+     133,
+     185
+    ],
+    "LLM-based": [
+     45,
+     54
+    ],
+    "tools.": [
+     46
+    ],
+    "This": [
+     47
+    ],
+    "mixed-methods": [
+     48
+    ],
+    "study": [
+     49
+    ],
+    "investigates": [
+     50
+    ],
+    "how": [
+     51,
+     95,
+     103
+    ],
+    "pedagogically-designed": [
+     53
+    ],
+    "chatbot": [
+     55,
+     92,
+     171
+    ],
+    "supports": [
+     56
+    ],
+    "students’": [
+     57,
+     134
+    ],
+    "efforts": [
+     59
+    ],
+    "in": [
+     60
+    ],
+    "an": [
+     61
+    ],
+    "introductory": [
+     62
+    ],
+    "programming": [
+     63
+    ],
+    "course.": [
+     64
+    ],
+    "We": [
+     65,
+     81
+    ],
+    "conducted": [
+     66
+    ],
+    "interviews": [
+     67
+    ],
+    "and": [
+     68,
+     102,
+     124,
+     147,
+     178,
+     192
+    ],
+    "think-aloud": [
+     70
+    ],
+    "tasks": [
+     71
+    ],
+    "with": [
+     72,
+     98,
+     109,
+     128,
+     136
+    ],
+    "20": [
+     73
+    ],
+    "students": [
+     74,
+     87,
+     143,
+     168
+    ],
+    "at": [
+     75
+    ],
+    "three": [
+     76
+    ],
+    "points": [
+     77
+    ],
+    "throughout": [
+     78
+    ],
+    "the": [
+     79,
+     91,
+     99,
+     110,
+     116,
+     129,
+     137,
+     145,
+     152
+    ],
+    "semester.": [
+     80
+    ],
+    "specifically": [
+     82
+    ],
+    "focused": [
+     83
+    ],
+    "characterizing": [
+     85
+    ],
+    "when": [
+     86
+    ],
+    "initiate": [
+     88
+    ],
+    "help": [
+     89
+    ],
+    "from": [
+     90,
+     115
+    ],
+    "during": [
+     93
+    ],
+    "debugging,": [
+     94
+    ],
+    "they": [
+     96,
+     104
+    ],
+    "engage": [
+     97
+    ],
+    "chatbot’s": [
+     100,
+     130
+    ],
+    "responses,": [
+     101,
+     131
+    ],
+    "describe": [
+     105
+    ],
+    "their": [
+     106
+    ],
+    "learning": [
+     107,
+     164
+    ],
+    "experiences": [
+     108
+    ],
+    "chatbot.": [
+     111
+    ],
+    "By": [
+     112
+    ],
+    "analyzing": [
+     113
+    ],
+    "data": [
+     114
+    ],
+    "tasks,": [
+     118
+    ],
+    "we": [
+     119,
+     188
+    ],
+    "identified": [
+     120
+    ],
+    "varying": [
+     121
+    ],
+    "help-seeking": [
+     122
+    ],
+    "behaviors": [
+     123,
+     173
+    ],
+    "levels": [
+     125
+    ],
+    "engagement": [
+     127,
+     177
+    ],
+    "depending": [
+     132
+    ],
+    "familiarity": [
+     135
+    ],
+    "suggested": [
+     138
+    ],
+    "strategies.": [
+     139,
+     166
+    ],
+    "Interviews": [
+     140
+    ],
+    "revealed": [
+     141
+    ],
+    "that": [
+     142
+    ],
+    "appreciated": [
+     144
+    ],
+    "content": [
+     146
+    ],
+    "experiential": [
+     148
+    ],
+    "knowledge": [
+     149
+    ],
+    "provided": [
+     150
+    ],
+    "by": [
+     151
+    ],
+    "chatbot,": [
+     153
+    ],
+    "but": [
+     154
+    ],
+    "did": [
+     155
+    ],
+    "not": [
+     156
+    ],
+    "view": [
+     157
+    ],
+    "as": [
+     159,
+     174,
+     180
+    ],
+    "primary": [
+     161
+    ],
+    "source": [
+     162
+    ],
+    "Additionally,": [
+     167
+    ],
+    "self-identified": [
+     169
+    ],
+    "certain": [
+     170
+    ],
+    "usage": [
+     172
+    ],
+    "negative,": [
+     175
+    ],
+    "“non-ideal”": [
+     176
+    ],
+    "others": [
+     179
+    ],
+    "positive,": [
+     181
+    ],
+    "“learning-oriented”": [
+     182
+    ],
+    "usage.": [
+     183
+    ],
+    "Based": [
+     184
+    ],
+    "our": [
+     186
+    ],
+    "findings,": [
+     187
+    ],
+    "discuss": [
+     189
+    ],
+    "pedagogical": [
+     190,
+     197
+    ],
+    "implications": [
+     191
+    ],
+    "future": [
+     193
+    ],
+    "directions": [
+     194
+    ],
+    "designing": [
+     196
+    ],
+    "chatbots": [
+     198
+    ],
+    "debugging.": [
+     201
+    ]
+   },
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "primary_location": {
+    "id": "doi:10.1145/3632620.3671092",
+    "doi": "https://doi.org/10.1145/3632620.3671092",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1145/3632620.3671092",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S7407085948",
+     "display_name": "ACM Conference on International Computing Education Research (ICER)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310319798",
+     "host_organization_name": "Association for Computing Machinery",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319798"
+     ],
+     "host_organization_lineage_names": [
+      "Association for Computing Machinery"
+     ],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Proceedings of the 2024 ACM Conference on International Computing Education Research - Volume 1",
+    "raw_type": "proceedings-article"
+   },
+   "best_oa_location": null,
+   "type": "conference-paper"
+  },
+  {
+   "id": "https://openalex.org/W4401357808",
+   "doi": "https://doi.org/10.1145/3632620.3671092",
+   "title": "Debugging with an AI Tutor: Investigating Novice Help-seeking Behaviors and Perceived Learning",
+   "publication_year": 2024,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5055783560",
+      "display_name": "Stephanie Yang",
+      "type": null,
+      "orcid": "https://orcid.org/0009-0006-7737-6729",
+      "observed_orcids": [
+       "https://orcid.org/0009-0006-7737-6729"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I136199984",
+       "display_name": "Harvard University",
+       "ror": "https://ror.org/03vek6s52",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Stephanie Yang",
+     "raw_affiliation_strings": [
+      "Harvard Graduate School of Education, United States"
+     ],
+     "raw_orcid": "https://orcid.org/0009-0006-7737-6729",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Harvard Graduate School of Education, United States",
+       "institution_ids": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5108771122",
+      "display_name": "Hanzhang Zhao",
+      "type": null,
+      "orcid": "https://orcid.org/0009-0001-7264-3588",
+      "observed_orcids": [
+       "https://orcid.org/0009-0001-7264-3588"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I136199984",
+       "display_name": "Harvard University",
+       "ror": "https://ror.org/03vek6s52",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Hanzhang Zhao",
+     "raw_affiliation_strings": [
+      "Harvard Graduate School of Education, USA"
+     ],
+     "raw_orcid": "https://orcid.org/0009-0001-7264-3588",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Harvard Graduate School of Education, USA",
+       "institution_ids": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5113322404",
+      "display_name": "Yudian Xu",
+      "type": null,
+      "orcid": "https://orcid.org/0009-0003-0650-2052",
+      "observed_orcids": [
+       "https://orcid.org/0009-0003-0650-2052"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I136199984",
+       "display_name": "Harvard University",
+       "ror": "https://ror.org/03vek6s52",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Yudian Xu",
+     "raw_affiliation_strings": [
+      "Harvard Graduate School of Education, USA"
+     ],
+     "raw_orcid": "https://orcid.org/0009-0003-0650-2052",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Harvard Graduate School of Education, USA",
+       "institution_ids": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5075352227",
+      "display_name": "Karen A. Brennan",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-0297-5413",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-0297-5413"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I136199984",
+       "display_name": "Harvard University",
+       "ror": "https://ror.org/03vek6s52",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Karen Brennan",
+     "raw_affiliation_strings": [
+      "Harvard Graduate School of Education, USA"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-0297-5413",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Harvard Graduate School of Education, USA",
+       "institution_ids": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5075953566",
+      "display_name": "Bertrand Schneider",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-0922-2593",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-0922-2593"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I136199984",
+       "display_name": "Harvard University",
+       "ror": "https://ror.org/03vek6s52",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Bertrand Schneider",
+     "raw_affiliation_strings": [
+      "Harvard Graduate School of Education, USA"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0003-0922-2593",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Harvard Graduate School of Education, USA",
+       "institution_ids": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ]
+    }
+   ],
+   "abstract_inverted_index": {
+    "Debugging": [
+     0
+    ],
+    "is": [
+     1
+    ],
+    "a": [
+     2,
+     52,
+     160
+    ],
+    "crucial": [
+     3
+    ],
+    "skill": [
+     4
+    ],
+    "for": [
+     5,
+     12,
+     28,
+     163,
+     195
+    ],
+    "programmers,": [
+     6
+    ],
+    "yet": [
+     7
+    ],
+    "it": [
+     8,
+     158
+    ],
+    "can": [
+     9
+    ],
+    "be": [
+     10
+    ],
+    "challenging": [
+     11
+    ],
+    "novices": [
+     13
+    ],
+    "to": [
+     14,
+     33,
+     199
+    ],
+    "learn.": [
+     15
+    ],
+    "The": [
+     16
+    ],
+    "introduction": [
+     17
+    ],
+    "of": [
+     18,
+     126
+    ],
+    "large": [
+     19
+    ],
+    "language": [
+     20
+    ],
+    "models": [
+     21
+    ],
+    "(LLMs)": [
+     22
+    ],
+    "has": [
+     23
+    ],
+    "opened": [
+     24
+    ],
+    "up": [
+     25
+    ],
+    "new": [
+     26
+    ],
+    "possibilities": [
+     27
+    ],
+    "providing": [
+     29
+    ],
+    "personalized": [
+     30
+    ],
+    "debugging": [
+     31,
+     58,
+     69,
+     117,
+     165
+    ],
+    "support": [
+     32,
+     200
+    ],
+    "students.": [
+     34
+    ],
+    "However,": [
+     35
+    ],
+    "concerns": [
+     36
+    ],
+    "have": [
+     37
+    ],
+    "been": [
+     38
+    ],
+    "raised": [
+     39
+    ],
+    "about": [
+     40
+    ],
+    "potential": [
+     41
+    ],
+    "student": [
+     42
+    ],
+    "over-reliance": [
+     43
+    ],
+    "on": [
+     44,
+     84,
+     133,
+     185
+    ],
+    "LLM-based": [
+     45,
+     54
+    ],
+    "tools.": [
+     46
+    ],
+    "This": [
+     47
+    ],
+    "mixed-methods": [
+     48
+    ],
+    "study": [
+     49
+    ],
+    "investigates": [
+     50
+    ],
+    "how": [
+     51,
+     95,
+     103
+    ],
+    "pedagogically-designed": [
+     53
+    ],
+    "chatbot": [
+     55,
+     92,
+     171
+    ],
+    "supports": [
+     56
+    ],
+    "students’": [
+     57,
+     134
+    ],
+    "efforts": [
+     59
+    ],
+    "in": [
+     60
+    ],
+    "an": [
+     61
+    ],
+    "introductory": [
+     62
+    ],
+    "programming": [
+     63
+    ],
+    "course.": [
+     64
+    ],
+    "We": [
+     65,
+     81
+    ],
+    "conducted": [
+     66
+    ],
+    "interviews": [
+     67
+    ],
+    "and": [
+     68,
+     102,
+     124,
+     147,
+     178,
+     192
+    ],
+    "think-aloud": [
+     70
+    ],
+    "tasks": [
+     71
+    ],
+    "with": [
+     72,
+     98,
+     109,
+     128,
+     136
+    ],
+    "20": [
+     73
+    ],
+    "students": [
+     74,
+     87,
+     143,
+     168
+    ],
+    "at": [
+     75
+    ],
+    "three": [
+     76
+    ],
+    "points": [
+     77
+    ],
+    "throughout": [
+     78
+    ],
+    "the": [
+     79,
+     91,
+     99,
+     110,
+     116,
+     129,
+     137,
+     145,
+     152
+    ],
+    "semester.": [
+     80
+    ],
+    "specifically": [
+     82
+    ],
+    "focused": [
+     83
+    ],
+    "characterizing": [
+     85
+    ],
+    "when": [
+     86
+    ],
+    "initiate": [
+     88
+    ],
+    "help": [
+     89
+    ],
+    "from": [
+     90,
+     115
+    ],
+    "during": [
+     93
+    ],
+    "debugging,": [
+     94
+    ],
+    "they": [
+     96,
+     104
+    ],
+    "engage": [
+     97
+    ],
+    "chatbot’s": [
+     100,
+     130
+    ],
+    "responses,": [
+     101,
+     131
+    ],
+    "describe": [
+     105
+    ],
+    "their": [
+     106
+    ],
+    "learning": [
+     107,
+     164
+    ],
+    "experiences": [
+     108
+    ],
+    "chatbot.": [
+     111
+    ],
+    "By": [
+     112
+    ],
+    "analyzing": [
+     113
+    ],
+    "data": [
+     114
+    ],
+    "tasks,": [
+     118
+    ],
+    "we": [
+     119,
+     188
+    ],
+    "identified": [
+     120
+    ],
+    "varying": [
+     121
+    ],
+    "help-seeking": [
+     122
+    ],
+    "behaviors": [
+     123,
+     173
+    ],
+    "levels": [
+     125
+    ],
+    "engagement": [
+     127,
+     177
+    ],
+    "depending": [
+     132
+    ],
+    "familiarity": [
+     135
+    ],
+    "suggested": [
+     138
+    ],
+    "strategies.": [
+     139,
+     166
+    ],
+    "Interviews": [
+     140
+    ],
+    "revealed": [
+     141
+    ],
+    "that": [
+     142
+    ],
+    "appreciated": [
+     144
+    ],
+    "content": [
+     146
+    ],
+    "experiential": [
+     148
+    ],
+    "knowledge": [
+     149
+    ],
+    "provided": [
+     150
+    ],
+    "by": [
+     151
+    ],
+    "chatbot,": [
+     153
+    ],
+    "but": [
+     154
+    ],
+    "did": [
+     155
+    ],
+    "not": [
+     156
+    ],
+    "view": [
+     157
+    ],
+    "as": [
+     159,
+     174,
+     180
+    ],
+    "primary": [
+     161
+    ],
+    "source": [
+     162
+    ],
+    "Additionally,": [
+     167
+    ],
+    "self-identified": [
+     169
+    ],
+    "certain": [
+     170
+    ],
+    "usage": [
+     172
+    ],
+    "negative,": [
+     175
+    ],
+    "“non-ideal”": [
+     176
+    ],
+    "others": [
+     179
+    ],
+    "positive,": [
+     181
+    ],
+    "“learning-oriented”": [
+     182
+    ],
+    "usage.": [
+     183
+    ],
+    "Based": [
+     184
+    ],
+    "our": [
+     186
+    ],
+    "findings,": [
+     187
+    ],
+    "discuss": [
+     189
+    ],
+    "pedagogical": [
+     190,
+     197
+    ],
+    "implications": [
+     191
+    ],
+    "future": [
+     193
+    ],
+    "directions": [
+     194
+    ],
+    "designing": [
+     196
+    ],
+    "chatbots": [
+     198
+    ],
+    "debugging.": [
+     201
+    ]
+   },
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "primary_location": {
+    "id": "doi:10.1145/3632620.3671092",
+    "doi": "https://doi.org/10.1145/3632620.3671092",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1145/3632620.3671092",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S7407085948",
+     "display_name": "ACM Conference on International Computing Education Research (ICER)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310319798",
+     "host_organization_name": "Association for Computing Machinery",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319798"
+     ],
+     "host_organization_lineage_names": [
+      "Association for Computing Machinery"
+     ],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Proceedings of the 2024 ACM Conference on International Computing Education Research - Volume 1",
+    "raw_type": "proceedings-article"
+   },
+   "best_oa_location": null,
+   "type": "conference-paper"
+  }
+ ],
+ "group_by": []
+}

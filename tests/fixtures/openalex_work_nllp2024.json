@@ -1,0 +1,878 @@
+{
+ "id": "https://openalex.org/W4404781388",
+ "doi": "https://doi.org/10.18653/v1/2024.nllp-1.8",
+ "title": "Information Extraction for Planning Court Cases",
+ "display_name": "Information Extraction for Planning Court Cases",
+ "alternate_titles": [],
+ "publication_year": 2024,
+ "publication_date": "2024-01-01",
+ "publication_date_precision": "year",
+ "ids": {
+  "openalex": "https://openalex.org/W4404781388",
+  "doi": "https://doi.org/10.18653/v1/2024.nllp-1.8"
+ },
+ "language": "en",
+ "primary_location": {
+  "id": "doi:10.18653/v1/2024.nllp-1.8",
+  "doi": "https://doi.org/10.18653/v1/2024.nllp-1.8",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.18653/v1/2024.nllp-1.8",
+  "pdf_url": "https://aclanthology.org/2024.nllp-1.8.pdf",
+  "source": {
+   "id": "https://openalex.org/S7407087203",
+   "display_name": "Natural Legal Language Processing Workshop (NLLP)",
+   "issn_l": null,
+   "issn": null,
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": false,
+   "is_suspected_hijacked": false,
+   "listed_in": [],
+   "host_organization": "https://openalex.org/P4310320244",
+   "host_organization_name": "Association for Computational Linguistics",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320244"
+   ],
+   "host_organization_lineage_names": [
+    "Association for Computational Linguistics"
+   ],
+   "type": "conference"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Proceedings of the Natural Legal Language Processing Workshop 2024",
+  "raw_type": "proceedings-article"
+ },
+ "parent_works": [
+  {
+   "id": "https://openalex.org/W4404781289",
+   "display_name": "Proceedings of the Natural Legal Language Processing Workshop 2024",
+   "relationship": "volume",
+   "link_type": "volume"
+  }
+ ],
+ "lineage": [
+  "https://openalex.org/W4404781388",
+  "https://openalex.org/W4404781289"
+ ],
+ "child_works_count": 0,
+ "pull_notice_works": [],
+ "type": "conference-paper",
+ "is_traditional": true,
+ "indexed_in": [
+  "crossref"
+ ],
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "hybrid",
+  "oa_url": "https://aclanthology.org/2024.nllp-1.8.pdf",
+  "any_repository_has_fulltext": false
+ },
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5068485386",
+    "display_name": "Drish Mali",
+    "type": null,
+    "orcid": "https://orcid.org/0009-0007-6675-3768",
+    "observed_orcids": [
+     "https://orcid.org/0009-0007-6675-3768"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I98677209",
+     "display_name": "University of Edinburgh",
+     "ror": "https://ror.org/01nrxwf90",
+     "country_code": "GB",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I98677209"
+     ]
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Drish Mali",
+   "raw_affiliation_strings": [
+    "The University of Edinburgh"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "The University of Edinburgh",
+     "institution_ids": [
+      "https://openalex.org/I98677209"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5081984955",
+    "display_name": "Rubash Mali",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [],
+   "countries": [],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Rubash Mali",
+   "raw_affiliation_strings": [
+    "Himalaya College of Engineering"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Himalaya College of Engineering",
+     "institution_ids": []
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5039102170",
+    "display_name": "Claire Barale",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-9798-0716",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-9798-0716"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I98677209",
+     "display_name": "University of Edinburgh",
+     "ror": "https://ror.org/01nrxwf90",
+     "country_code": "GB",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I98677209"
+     ]
+    }
+   ],
+   "countries": [
+    "GB"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Claire Barale",
+   "raw_affiliation_strings": [
+    "The University of Edinburgh"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "The University of Edinburgh",
+     "institution_ids": [
+      "https://openalex.org/I98677209"
+     ]
+    }
+   ]
+  }
+ ],
+ "institutions": [],
+ "countries_distinct_count": 1,
+ "institutions_distinct_count": 1,
+ "corresponding_author_ids": [],
+ "corresponding_institution_ids": [],
+ "apc_list": null,
+ "apc_paid": null,
+ "fwci": 6.083,
+ "has_fulltext": true,
+ "cited_by_count": 7,
+ "reviewed_by_count": 0,
+ "citation_normalized_percentile": {
+  "value": 0.96533916,
+  "is_in_top_1_percent": false,
+  "is_in_top_10_percent": true
+ },
+ "cited_by_percentile_year": {
+  "min": 83,
+  "max": 85
+ },
+ "biblio": {
+  "volume": null,
+  "issue": null,
+  "first_page": "97",
+  "last_page": "114"
+ },
+ "is_retracted": false,
+ "is_pulled": false,
+ "is_paratext": false,
+ "is_xpac": false,
+ "primary_topic": {
+  "id": "https://openalex.org/T13643",
+  "display_name": "Artificial Intelligence in Law",
+  "score": 0.975600004196167,
+  "subfield": {
+   "id": "https://openalex.org/subfields/3308",
+   "display_name": "Law"
+  },
+  "field": {
+   "id": "https://openalex.org/fields/33",
+   "display_name": "Social Sciences"
+  },
+  "domain": {
+   "id": "https://openalex.org/domains/2",
+   "display_name": "Social Sciences"
+  }
+ },
+ "topics": [
+  {
+   "id": "https://openalex.org/T13643",
+   "display_name": "Artificial Intelligence in Law",
+   "score": 0.975600004196167,
+   "subfield": {
+    "id": "https://openalex.org/subfields/3308",
+    "display_name": "Law"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/33",
+    "display_name": "Social Sciences"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/2",
+    "display_name": "Social Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10028",
+   "display_name": "Topic Modeling",
+   "score": 0.023000000044703484,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1702",
+    "display_name": "Artificial Intelligence"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10601",
+   "display_name": "Handwritten Text Recognition Techniques",
+   "score": 0.00019999999494757503,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1707",
+    "display_name": "Computer Vision and Pattern Recognition"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "keywords": [
+  {
+   "id": "https://openalex.org/keywords/information-extraction",
+   "display_name": "information extraction",
+   "score": 0.7680000066757202
+  },
+  {
+   "id": "https://openalex.org/keywords/named-entity-recognition",
+   "display_name": "named entity recognition",
+   "score": 0.8420000076293945
+  },
+  {
+   "id": "https://openalex.org/keywords/multi-label-classification",
+   "display_name": "multi-label classification",
+   "score": 0.9760000109672546
+  },
+  {
+   "id": "https://openalex.org/keywords/legal-documents",
+   "display_name": "legal documents",
+   "score": 0.656000018119812
+  },
+  {
+   "id": "https://openalex.org/keywords/xml-documents",
+   "display_name": "XML documents",
+   "score": 0.382999986410141
+  },
+  {
+   "id": "https://openalex.org/keywords/annotated-data",
+   "display_name": "annotated dataset",
+   "score": 0.6119999885559082
+  },
+  {
+   "id": "https://openalex.org/keywords/llm-assisted-annotation",
+   "display_name": "LLM-assisted annotation",
+   "score": 0.7549999952316284
+  },
+  {
+   "id": "https://openalex.org/keywords/domain-specific-language-models",
+   "display_name": "domain-specific language models",
+   "score": 0.8240000009536743
+  },
+  {
+   "id": "https://openalex.org/keywords/legal-research-automation",
+   "display_name": "legal research automation",
+   "score": 0.5049999952316284
+  }
+ ],
+ "concepts": [
+  {
+   "id": "https://openalex.org/C41008148",
+   "wikidata": "https://www.wikidata.org/wiki/Q21198",
+   "display_name": "Computer science",
+   "level": 0,
+   "score": 0.6151111125946045
+  },
+  {
+   "id": "https://openalex.org/C195807954",
+   "wikidata": "https://www.wikidata.org/wiki/Q1662562",
+   "display_name": "Information extraction",
+   "level": 2,
+   "score": 0.531238317489624
+  },
+  {
+   "id": "https://openalex.org/C23123220",
+   "wikidata": "https://www.wikidata.org/wiki/Q816826",
+   "display_name": "Information retrieval",
+   "level": 1,
+   "score": 0.30165889859199524
+  }
+ ],
+ "mesh": [],
+ "locations_count": 1,
+ "locations": [
+  {
+   "id": "doi:10.18653/v1/2024.nllp-1.8",
+   "doi": "https://doi.org/10.18653/v1/2024.nllp-1.8",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.18653/v1/2024.nllp-1.8",
+   "pdf_url": "https://aclanthology.org/2024.nllp-1.8.pdf",
+   "source": {
+    "id": "https://openalex.org/S7407087203",
+    "display_name": "Natural Legal Language Processing Workshop (NLLP)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4310320244",
+    "host_organization_name": "Association for Computational Linguistics",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320244"
+    ],
+    "host_organization_lineage_names": [
+     "Association for Computational Linguistics"
+    ],
+    "type": "conference"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Proceedings of the Natural Legal Language Processing Workshop 2024",
+   "raw_type": "proceedings-article"
+  }
+ ],
+ "best_oa_location": {
+  "id": "doi:10.18653/v1/2024.nllp-1.8",
+  "doi": "https://doi.org/10.18653/v1/2024.nllp-1.8",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.18653/v1/2024.nllp-1.8",
+  "pdf_url": "https://aclanthology.org/2024.nllp-1.8.pdf",
+  "source": {
+   "id": "https://openalex.org/S7407087203",
+   "display_name": "Natural Legal Language Processing Workshop (NLLP)",
+   "issn_l": null,
+   "issn": null,
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": false,
+   "is_suspected_hijacked": false,
+   "listed_in": [],
+   "host_organization": "https://openalex.org/P4310320244",
+   "host_organization_name": "Association for Computational Linguistics",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310320244"
+   ],
+   "host_organization_lineage_names": [
+    "Association for Computational Linguistics"
+   ],
+   "type": "conference"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Proceedings of the Natural Legal Language Processing Workshop 2024",
+  "raw_type": "proceedings-article"
+ },
+ "sustainable_development_goals": [
+  {
+   "score": 0.666700005531311,
+   "id": "https://metadata.un.org/sdg/16",
+   "display_name": "Peace, justice, and strong institutions"
+  }
+ ],
+ "study_designs": [],
+ "awards": [],
+ "funders": [],
+ "has_content": {
+  "pdf": true,
+  "grobid_xml": true
+ },
+ "content_urls": {
+  "pdf": "https://content.openalex.org/works/W4404781388.pdf",
+  "grobid_xml": "https://content.openalex.org/works/W4404781388.grobid-xml"
+ },
+ "referenced_works_count": 44,
+ "referenced_works": [
+  "https://openalex.org/W160871333",
+  "https://openalex.org/W1966716734",
+  "https://openalex.org/W2075635421",
+  "https://openalex.org/W2179519966",
+  "https://openalex.org/W2592064971",
+  "https://openalex.org/W2782959635",
+  "https://openalex.org/W2888185184",
+  "https://openalex.org/W2896457183",
+  "https://openalex.org/W2901917230",
+  "https://openalex.org/W2978017171",
+  "https://openalex.org/W2980282514",
+  "https://openalex.org/W3011594683",
+  "https://openalex.org/W3030163527",
+  "https://openalex.org/W3035375600",
+  "https://openalex.org/W3045733172",
+  "https://openalex.org/W3092129462",
+  "https://openalex.org/W3117829624",
+  "https://openalex.org/W3121217868",
+  "https://openalex.org/W3199522085",
+  "https://openalex.org/W4287854527",
+  "https://openalex.org/W4287889324",
+  "https://openalex.org/W4294436632",
+  "https://openalex.org/W4318148222",
+  "https://openalex.org/W4322718191",
+  "https://openalex.org/W4327499388",
+  "https://openalex.org/W4376112997",
+  "https://openalex.org/W4378902066",
+  "https://openalex.org/W4379512971",
+  "https://openalex.org/W4380551700",
+  "https://openalex.org/W4385567153",
+  "https://openalex.org/W4385570803",
+  "https://openalex.org/W4385571145",
+  "https://openalex.org/W4385571278",
+  "https://openalex.org/W4385574011",
+  "https://openalex.org/W4386519508",
+  "https://openalex.org/W4387221840",
+  "https://openalex.org/W4389509906",
+  "https://openalex.org/W4389524036",
+  "https://openalex.org/W4391092890",
+  "https://openalex.org/W4391158709",
+  "https://openalex.org/W4391567285",
+  "https://openalex.org/W4402683730",
+  "https://openalex.org/W4411630025",
+  "https://openalex.org/W7133233472"
+ ],
+ "related_works": [
+  "https://openalex.org/W7152050407",
+  "https://openalex.org/W4311236695",
+  "https://openalex.org/W4401905917",
+  "https://openalex.org/W7171770475",
+  "https://openalex.org/W3127045175",
+  "https://openalex.org/W4206297296",
+  "https://openalex.org/W4318148222",
+  "https://openalex.org/W2888185184",
+  "https://openalex.org/W4379539303",
+  "https://openalex.org/W4385566950"
+ ],
+ "abstract_inverted_index": {
+  "Legal": [
+   0
+  ],
+  "documents": [
+   1
+  ],
+  "are": [
+   2
+  ],
+  "often": [
+   3
+  ],
+  "long": [
+   4
+  ],
+  "and": [
+   5,
+   10,
+   22,
+   58,
+   89,
+   103,
+   140
+  ],
+  "unstructured,": [
+   6
+  ],
+  "making": [
+   7
+  ],
+  "them": [
+   8,
+   64
+  ],
+  "challenging": [
+   9
+  ],
+  "time-consuming": [
+   11
+  ],
+  "to": [
+   12,
+   38,
+   62
+  ],
+  "apprehend.": [
+   13
+  ],
+  "An": [
+   14
+  ],
+  "automatic": [
+   15
+  ],
+  "system": [
+   16,
+   37
+  ],
+  "that": [
+   17,
+   115
+  ],
+  "can": [
+   18
+  ],
+  "identify": [
+   19
+  ],
+  "relevant": [
+   20
+  ],
+  "entities": [
+   21
+  ],
+  "labels": [
+   23
+  ],
+  "within": [
+   24
+  ],
+  "legal": [
+   25,
+   31,
+   40,
+   104
+  ],
+  "documents,": [
+   26
+  ],
+  "would": [
+   27
+  ],
+  "significantly": [
+   28
+  ],
+  "reduce": [
+   29
+  ],
+  "the": [
+   30,
+   75,
+   121,
+   126,
+   133,
+   143
+  ],
+  "research": [
+   32,
+   69,
+   131
+  ],
+  "time.": [
+   33
+  ],
+  "We": [
+   34,
+   98
+  ],
+  "developed": [
+   35
+  ],
+  "a": [
+   36,
+   79,
+   82
+  ],
+  "streamline": [
+   39
+  ],
+  "case": [
+   41
+  ],
+  "analysis": [
+   42
+  ],
+  "from": [
+   43,
+   50
+  ],
+  "planning": [
+   44
+  ],
+  "courts": [
+   45
+  ],
+  "by": [
+   46,
+   87
+  ],
+  "extracting": [
+   47
+  ],
+  "key": [
+   48
+  ],
+  "information": [
+   49,
+   119
+  ],
+  "XML": [
+   51
+  ],
+  "files": [
+   52
+  ],
+  "using": [
+   53,
+   96
+  ],
+  "Named": [
+   54
+  ],
+  "Entity": [
+   55
+  ],
+  "Recognition": [
+   56
+  ],
+  "(NER)": [
+   57
+  ],
+  "multi-label": [
+   59,
+   83,
+   92,
+   127
+  ],
+  "classification": [
+   60,
+   128
+  ],
+  "models": [
+   61,
+   106,
+   124
+  ],
+  "convert": [
+   63
+  ],
+  "into": [
+   65
+  ],
+  "structured": [
+   66
+  ],
+  "form.": [
+   67
+  ],
+  "This": [
+   68
+  ],
+  "contributes": [
+   70
+  ],
+  "three": [
+   71
+  ],
+  "novel": [
+   72
+  ],
+  "datasets": [
+   73,
+   93
+  ],
+  "for": [
+   74,
+   125
+  ],
+  "Planning": [
+   76
+  ],
+  "Court": [
+   77
+  ],
+  "cases:": [
+   78
+  ],
+  "NER": [
+   80
+  ],
+  "dataset,": [
+   81
+  ],
+  "dataset": [
+   84
+  ],
+  "fully": [
+   85
+  ],
+  "annotated": [
+   86,
+   95
+  ],
+  "humans,": [
+   88
+  ],
+  "newly": [
+   90
+  ],
+  "re-annotated": [
+   91
+  ],
+  "partially": [
+   94
+  ],
+  "LLMs.": [
+   97
+  ],
+  "experimented": [
+   99
+  ],
+  "with": [
+   100,
+   107,
+   138
+  ],
+  "various": [
+   101
+  ],
+  "general-purpose": [
+   102
+  ],
+  "domain-specific": [
+   105,
+   136
+  ],
+  "different": [
+   108
+  ],
+  "maximum": [
+   109
+  ],
+  "sequence": [
+   110
+  ],
+  "lengths.": [
+   111
+  ],
+  "It": [
+   112
+  ],
+  "was": [
+   113
+  ],
+  "noted": [
+   114
+  ],
+  "incorporating": [
+   116
+  ],
+  "paragraph": [
+   117
+  ],
+  "position": [
+   118
+  ],
+  "improved": [
+   120
+  ],
+  "performance": [
+   122
+  ],
+  "of": [
+   123,
+   135
+  ],
+  "task.": [
+   129
+  ],
+  "Our": [
+   130
+  ],
+  "highlighted": [
+   132
+  ],
+  "importance": [
+   134
+  ],
+  "models,": [
+   137
+  ],
+  "LegalRoBERTa": [
+   139
+  ],
+  "LexLM": [
+   141
+  ],
+  "demonstrating": [
+   142
+  ],
+  "best": [
+   144
+  ],
+  "performance.": [
+   145
+  ]
+ },
+ "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4404781388",
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 5
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 2
+  }
+ ],
+ "updated_date": "2026-11-30T10:53:49.223530",
+ "created_date": "2024-11-28T00:00:00"
+}

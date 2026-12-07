@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!DOCTYPE dblp SYSTEM "dblp.dtd">
+<dblp>
+<inproceedings mdate="2024-08-22" key="conf/icer/FullPaper24">
+<author orcid="0000-0001-0000-0000">J&uuml;rgen M&uuml;ller 0002</author>
+<author>Ana Silva</author>
+<title>Novices and <i>LLM</i> Code: A Study of H<sub>2</sub> Trust.</title>
+<pages>100-115</pages>
+<year>2024</year>
+<booktitle>ICER (1)</booktitle>
+<ee>https://doi.org/10.1145/3632620.0000001</ee>
+<crossref>conf/icer/2024-1</crossref>
+<url>db/conf/icer/icer2024-1.html#FullPaper24</url>
+</inproceedings>
+<inproceedings mdate="2024-08-22" key="conf/icer/Poster24">
+<author>Some Body</author>
+<title>A Poster in Volume Two.</title>
+<pages>546</pages>
+<year>2024</year>
+<booktitle>ICER (2)</booktitle>
+<ee>https://doi.org/10.1145/3632621.0000002</ee>
+</inproceedings>
+<inproceedings mdate="2022-01-01" key="conf/sigcse/ShortOld21">
+<author>Old Author</author>
+<title>A Two-Page Abstract From Before 2022.</title>
+<pages>1300-1301</pages>
+<year>2021</year>
+<booktitle>SIGCSE</booktitle>
+<ee>https://doi.org/10.1145/0000000.0000003</ee>
+</inproceedings>
+<article mdate="2025-05-21" key="journals/pacmse/Fse24">
+<author>Lin Shi 0006</author>
+<title>ClarifyGPT: Requirements Clarification?</title>
+<pages>2332-2354</pages>
+<year>2024</year>
+<volume>1</volume>
+<journal>Proc. ACM Softw. Eng.</journal>
+<number>FSE</number>
+<ee>https://doi.org/10.1145/3660810</ee>
+<ee>https://www.wikidata.org/entity/Q130803339</ee>
+</article><article mdate="2025-09-24" key="journals/pacmse/Issta25">
+<author>Same Line Start</author>
+<title>An ISSTA Paper That Starts On The Same Line.</title>
+<pages>1-20</pages>
+<year>2025</year>
+<volume>2</volume>
+<journal>Proc. ACM Softw. Eng.</journal>
+<number>ISSTA</number>
+<ee>https://doi.org/10.1145/9999999</ee>
+</article><article mdate="2025-01-01" key="journals/tosem/Journal24">
+<author>Journal Person</author>
+<title>Article-Numbered Journal Paper.</title>
+<pages>52</pages>
+<year>2024</year>
+<volume>33</volume>
+<journal>ACM Trans. Softw. Eng. Methodol.</journal>
+<ee>https://doi.org/10.1145/3600000</ee>
+</article>
+<inproceedings mdate="2024-01-01" key="conf/iclr/NoDoi24">
+<author>Open Reviewer</author>
+<title>A Paper Without A DOI.</title>
+<year>2024</year>
+<booktitle>ICLR</booktitle>
+<ee>https://openreview.net/forum?id=abc123</ee>
+</inproceedings>
+<inproceedings mdate="2024-01-01" key="conf/vldb/Unrelated24">
+<author>Not Ours</author>
+<title>A Venue We Do Not Track.</title>
+<year>2024</year>
+<booktitle>VLDB</booktitle>
+</inproceedings>
+</dblp>

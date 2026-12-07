@@ -1,0 +1,240 @@
+# LitTrace venue registry — one entry per venue.
+#
+# Venue membership comes from DBLP (data/dblp/dblp.xml.gz, release used is recorded in the cache).
+# Each venue lists one or more DBLP `sources`. A DBLP record belongs to the venue if it matches a source:
+#   dblp_key   key prefix, e.g. conf/icer  (records look like conf/icer/ReevesCM24)
+#   tracks     allowed <booktitle> (conferences) or <journal> (journals) values. Omit = any.
+#              Companion volumes, posters, workshops are left out on purpose; add them here to include them.
+#   number     required <number> value (used to split FSE from ISSTA inside PACMSE)
+#   year_from / year_to   inclusive year limits for this source
+#
+# min_pages: conference papers shorter than this are dropped (posters, abstracts). Records without
+#            page data are kept. Leave unset for journals: they use article numbers, not page ranges.
+# doi_availability: full | partial | none  (measured on 2022+ DBLP records, Dec 4 2026)
+#            When DBLP has no DOI, OpenAlex matching uses title (>=90) + author surname + year +-1.
+#
+# Verified against the DBLP XML release of Dec 3, 2026.
+
+venues:
+  # ---------------- Computing education ----------------
+  icer:
+    name: ACM Conference on International Computing Education Research
+    short_name: ICER
+    publisher: ACM
+    type: conference
+    doi_availability: full
+    min_pages: 4
+    sources:
+      - dblp_key: conf/icer
+        tracks: ["ICER", "ICER (1)"]  # ICER (2) = posters, doctoral consortium (mostly 1-2 pages)
+
+  sigcse:
+    name: ACM Technical Symposium on Computer Science Education
+    short_name: SIGCSE TS
+    publisher: ACM
+    type: conference
+    doi_availability: full
+    min_pages: 4
+    sources:
+      - dblp_key: conf/sigcse
+        tracks: ["SIGCSE", "SIGCSE (1)"]  # SIGCSE (2) since 2022 = posters/panels/abstracts; SIGCSE Virtual excluded
+    notes: Before 2022 papers and abstracts share one booktitle; min_pages separates them.
+
+  iticse:
+    name: ACM Conference on Innovation and Technology in Computer Science Education
+    short_name: ITiCSE
+    publisher: ACM
+    type: conference
+    doi_availability: full
+    min_pages: 4
+    sources:
+      - dblp_key: conf/iticse
+        tracks: ["ITiCSE", "ITiCSE (1)"]  # ITiCSE (2) = posters/abstracts; ITiCSE-WGR (working groups) excluded
+
+  ace:
+    name: Australasian Computing Education Conference
+    short_name: ACE
+    publisher: ACM
+    type: conference
+    doi_availability: full
+    min_pages: 4
+    sources:
+      - dblp_key: conf/ace
+        tracks: ["ACE"]
+
+  toce:
+    name: ACM Transactions on Computing Education
+    short_name: TOCE
+    publisher: ACM
+    type: journal
+    doi_availability: full
+    sources:
+      - dblp_key: journals/jeric  # DBLP keeps TOCE up to 2023 under its predecessor's key (JERIC)
+        tracks: ["ACM Trans. Comput. Educ."]
+      - dblp_key: journals/toce
+        tracks: ["ACM Trans. Comput. Educ."]
+
+  csedu:
+    name: Computer Science Education (Taylor & Francis)
+    short_name: CSE journal
+    publisher: Taylor & Francis
+    type: journal
+    doi_availability: full
+    sources:
+      - dblp_key: journals/csedu
+        tracks: ["Comput. Sci. Educ."]
+    notes: Not ACM, so open access depends on each paper.
+
+  # ---------------- Software engineering ----------------
+  icse:
+    name: International Conference on Software Engineering
+    short_name: ICSE
+    publisher: ACM/IEEE
+    type: conference
+    doi_availability: full
+    min_pages: 4
+    sources:
+      - dblp_key: conf/icse
+        tracks: ["ICSE", "ICSE (1)"]  # companion, NIER, SEIP, SEET and co-located workshops excluded
+    notes: DBLP had only part of ICSE 2026 indexed as of Dec 2026.
+
+  fse:
+    name: ACM International Conference on the Foundations of Software Engineering
+    short_name: FSE
+    publisher: ACM
+    type: conference
+    doi_availability: full
+    min_pages: 4
+    sources:
+      - dblp_key: conf/sigsoft
+        tracks: ["ESEC/SIGSOFT FSE", "SIGSOFT FSE", "ESEC / SIGSOFT FSE"]
+        year_to: 2023
+      - dblp_key: journals/pacmse  # from 2024 FSE is published as PACMSE <volume>(FSE)
+        number: FSE
+        year_from: 2024
+    notes: PACMSE also holds ISSTA (number=ISSTA); the number filter keeps them apart.
+
+  ase:
+    name: IEEE/ACM International Conference on Automated Software Engineering
+    short_name: ASE
+    publisher: IEEE/ACM
+    type: conference
+    doi_availability: full
+    min_pages: 4
+    sources:
+      - dblp_key: conf/kbse
+        tracks: ["ASE"]  # ASE Workshops / ASEW excluded
+
+  tosem:
+    name: ACM Transactions on Software Engineering and Methodology
+    short_name: TOSEM
+    publisher: ACM
+    type: journal
+    doi_availability: full
+    sources:
+      - dblp_key: journals/tosem
+        tracks: ["ACM Trans. Softw. Eng. Methodol."]
+
+  tse:
+    name: IEEE Transactions on Software Engineering
+    short_name: TSE
+    publisher: IEEE
+    type: journal
+    doi_availability: full
+    sources:
+      - dblp_key: journals/tse
+        tracks: ["IEEE Trans. Software Eng."]
+
+  ese:
+    name: Empirical Software Engineering
+    short_name: EMSE
+    publisher: Springer
+    type: journal
+    doi_availability: full
+    sources:
+      - dblp_key: journals/ese
+        tracks: ["Empir. Softw. Eng."]
+
+  # ---------------- AI / ML ----------------
+  neurips:
+    name: Conference on Neural Information Processing Systems
+    short_name: NeurIPS
+    publisher: NeurIPS Foundation
+    type: conference
+    doi_availability: none
+    min_pages: 4
+    sources:
+      - dblp_key: conf/nips
+        tracks: ["NIPS", "NeurIPS"]  # Datasets & Benchmarks and workshops excluded
+
+  icml:
+    name: International Conference on Machine Learning
+    short_name: ICML
+    publisher: PMLR
+    type: conference
+    doi_availability: none
+    min_pages: 4
+    sources:
+      - dblp_key: conf/icml
+        tracks: ["ICML", "ICML (1)", "ICML (2)", "ICML (3)"]  # position papers and workshops excluded
+
+  iclr:
+    name: International Conference on Learning Representations
+    short_name: ICLR
+    publisher: OpenReview
+    type: conference
+    doi_availability: none
+    sources:
+      - dblp_key: conf/iclr
+        tracks: ["ICLR", "ICLR (Poster)"]  # 2017-19 posters are accepted main-track papers; Tiny Papers excluded
+    notes: No page data in DBLP; links go to OpenReview.
+
+  # ---------------- NLP ----------------
+  acl:
+    name: Annual Meeting of the Association for Computational Linguistics
+    short_name: ACL
+    publisher: ACL
+    type: conference
+    doi_availability: full
+    min_pages: 4
+    sources:
+      - dblp_key: conf/acl
+        tracks: ["ACL", "ACL (1)", "ACL (2)", "ACL/IJCNLP (1)", "ACL/IJCNLP (2)"]
+    notes: Findings of ACL excluded by default; add "ACL (Findings)" / "ACL/IJCNLP (Findings)" to include.
+
+  emnlp:
+    name: Conference on Empirical Methods in Natural Language Processing
+    short_name: EMNLP
+    publisher: ACL
+    type: conference
+    doi_availability: partial
+    min_pages: 4
+    sources:
+      - dblp_key: conf/emnlp
+        tracks: ["EMNLP", "EMNLP (1)", "EMNLP/IJCNLP (1)"]
+    notes: Findings excluded by default; add "EMNLP (Findings)" to include.
+
+  naacl:
+    name: Annual Conference of the North American Chapter of the ACL
+    short_name: NAACL
+    publisher: ACL
+    type: conference
+    doi_availability: full
+    min_pages: 4
+    sources:
+      - dblp_key: conf/naacl
+        tracks: ["HLT-NAACL", "NAACL-HLT", "NAACL-HLT (1)", "NAACL-HLT (2)",
+                 "NAACL (Long Papers)", "NAACL (Short Papers)"]
+    notes: Findings and industry tracks excluded by default.
+
+  # ---------------- HCI ----------------
+  chi:
+    name: ACM CHI Conference on Human Factors in Computing Systems
+    short_name: CHI
+    publisher: ACM
+    type: conference
+    doi_availability: full
+    min_pages: 4
+    sources:
+      - dblp_key: conf/chi
+        tracks: ["CHI"]  # Extended Abstracts and workshops excluded
